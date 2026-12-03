@@ -1,0 +1,25 @@
+CAIRNFIELD OUTFITTERS — TENTS AND SHELTERS SPECIFICATIONS
+Document ID: CF-SPEC-005 | Owner: Product Team | Season: 2026–2027
+
+1. LINEUP
+Model | Season rating | Capacity | Trail weight | Floor area | Wind rating | Price
+Ridgeback 1 | 3-season | 1 person | 2 lb 6 oz | 20 sq ft | 30 mph | $279
+Ridgeback 2 | 3-season | 2 person | 3 lb 4 oz | 29 sq ft | 30 mph | $349
+Ridgeback 2 XT | 3+ season (shoulder) | 2 person | 4 lb 1 oz | 30 sq ft | 40 mph | $429
+Talus 2 | 4-season (mountaineering) | 2 person | 6 lb 2 oz | 32 sq ft | 55 mph | $649
+Basecamp 6 | 3-season (car camping) | 6 person | 17 lb 8 oz | 90 sq ft | 25 mph | $499
+
+2. WHAT THE WIND RATING MEANS
+Cairnfield wind ratings are the sustained wind speed at which the tent, pitched with all guylines and stakes, held shape without pole failure in Cairnfield's wind-tunnel test. Gusts above the rating may cause pole failure. Cairnfield does not recommend pitching any tent when forecast gusts exceed 1.25x its wind rating.
+
+3. SNOW LOAD
+Only the Talus 2 is rated for snow load (up to 12 inches of wet snow on the fly). Ridgeback 2 XT tolerates light snow (under 3 inches) if cleared regularly. Ridgeback 1, Ridgeback 2, and Basecamp 6 are not rated for snow.
+
+4. INCLUDED ITEMS
+All tents include stakes, guylines, and a stuff sack. Footprints are sold separately ($45 for Ridgeback, $65 for Talus, $85 for Basecamp 6). Talus 2 includes snow stakes.
+
+5. PITCH TIME (FROM CAIRNFIELD STAFF TESTS)
+Ridgeback 1 and 2: about 4 minutes. Ridgeback 2 XT: about 6 minutes. Talus 2: about 9 minutes. Basecamp 6: about 15 minutes with two people.
+
+6. RENTAL AVAILABILITY
+Ridgeback 2 and Basecamp 6 are available to rent. Talus 2 is purchase only.

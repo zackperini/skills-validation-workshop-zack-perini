@@ -1,0 +1,29 @@
+CAIRNFIELD OUTFITTERS — SLEEPING BAG SPECIFICATIONS AND SELECTION GUIDE
+Document ID: CF-SPEC-004 | Owner: Product Team | Season: 2026–2027
+
+1. HOW CAIRNFIELD RATES BAGS
+All Cairnfield bags are lab-tested to ISO 23537. Each bag lists two numbers:
+- Comfort rating: the lowest temperature at which a typical cold sleeper stays comfortable in a relaxed position.
+- Limit rating: the lowest temperature at which a typical warm sleeper can sleep curled up for 8 hours without shivering.
+The model name (for example "Ember 15") refers to the LIMIT rating in °F, not the comfort rating.
+
+CAIRNFIELD SELECTION RULE: Choose a bag whose COMFORT rating is at least 10°F below the expected overnight low. For alpine or exposed campsites, also account for wind; Cairnfield staff add a further 5°F margin above 9,000 feet.
+
+2. LINEUP
+Model | Insulation | Comfort | Limit | Weight | Packed size | Price
+Lantern 40 | Synthetic (Thermaloft) | 50°F | 40°F | 1 lb 9 oz | 6 x 11 in | $119
+Ember 30 | Synthetic (Thermaloft) | 39°F | 30°F | 2 lb 4 oz | 8 x 14 in | $159
+Ember 15 | Synthetic (Thermaloft) | 26°F | 15°F | 3 lb 2 oz | 9 x 16 in | $199
+Drift 20 | 800-fill hydrophobic down | 30°F | 20°F | 1 lb 14 oz | 7 x 12 in | $329
+Drift 0 | 800-fill hydrophobic down | 11°F | 0°F | 2 lb 11 oz | 9 x 15 in | $449
+
+3. FEATURES
+- Ember bags: two-way zipper, draft collar, stuff sack included. Synthetic insulation keeps warmth when damp — recommended for the Pacific Northwest coast and wet shoulder seasons.
+- Drift bags: water-resistant 20D shell, full-length draft tube, compression sack and storage sack included. Best warmth-to-weight; recommended for alpine and dry cold.
+- Lantern 40: summer-only bag; not recommended for any trip with forecast lows below 50°F.
+
+4. SLEEPING PAD PAIRING
+Bag ratings assume an insulated pad with an R-value of at least 4. Cairnfield recommends R-value 5 or higher on snow. The Cairnfield Strata pad (R 5.2, $149) is the recommended pairing for Ember 15 and Drift 0 on snow.
+
+5. SIZE OPTIONS
+All bags come in Regular (fits to 6 ft) and Long (fits to 6 ft 6 in, +$20). Drift 0 is also available in a Wide version (+$40).
