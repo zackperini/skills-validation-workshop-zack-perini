@@ -22,7 +22,7 @@ echo "==> Enabling the BigQuery remote MCP server"
 # Some projects get this automatically with the BigQuery API; harmless if so.
 gcloud components install beta --quiet >/dev/null 2>&1 || true
 gcloud beta services mcp enable bigquery.googleapis.com --project="${PROJECT_ID}" \
-  || echo "WARN: could not enable the MCP server from gcloud. See README, 'If something fails'."
+  || echo "WARN: could not enable the MCP server from gcloud. See README, 'Troubleshooting'."
 
 echo "==> Granting roles needed to call the BigQuery MCP server"
 for ROLE in roles/mcp.toolUser roles/bigquery.jobUser roles/bigquery.dataViewer; do

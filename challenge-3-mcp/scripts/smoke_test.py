@@ -45,7 +45,7 @@ async def main(live: bool) -> int:
 
     for ts in (a.usgs_toolset, a.bigquery_toolset):
         await ts.close()
-    print("\nAll good." if ok else "\nSee README > 'If something fails'.")
+    print("\nAll good." if ok else "\nSee README > 'Troubleshooting'.")
     return 0 if ok else 1
 
 
