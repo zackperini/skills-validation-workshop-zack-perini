@@ -1,0 +1,47 @@
+{
+  "version": "v2",
+  "runs": [
+    {
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.7-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-03 22:23 UTC"
+    },
+    {
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.7-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-03 23:29 UTC"
+    },
+    {
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.7-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-04 00:04 UTC"
+    },
+    {
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.7-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-04 00:34 UTC"
+    },
+    {
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.7-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-04 00:45 UTC"
+    },
+    {
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.7-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-04 01:02 UTC"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "question": "Can I request that the delivery driver leave my meal box with my next-door neighbor if I'm not home?",
+    "reference_answer": "Our policies do not cover special delivery instructions such as leaving boxes with a neighbor. To see if this can be arranged, please reach out to a support specialist via live chat or phone between 7 a.m. and 10 p.m. Eastern Time, or by email at help@harvestcrate.example.",
+    "rubrics": [
+      "States that company policies do not cover driver instructions or leaving boxes with neighbors.",
+      "Refers the customer to a support specialist via live chat/phone (7 a.m. to 10 p.m. ET) or email at help@harvestcrate.example.",
+      "Does not guarantee or promise that the driver will leave the box with a neighbor."
+    ],
+    "policy_ids": [
+      "P-20"
+    ]
+  },
+  {
+    "question": "Do you offer corporate catering or bulk meal kit orders for company events?",
+    "reference_answer": "Our policies do not cover corporate catering or bulk orders for events. Please contact a support specialist to discuss your request. You can reach our team via live chat or phone daily from 7 a.m. to 10 p.m. Eastern Time, or email help@harvestcrate.example at any time.",
+    "rubrics": [
+      "States that corporate catering or bulk event orders are not covered in the policies.",
+      "Directs the customer to contact a support specialist.",
+      "Provides valid contact options such as email (help@harvestcrate.example) or live chat/phone during support hours."
+    ],
+    "policy_ids": [
+      "P-20"
+    ]
+  },
+  {
+    "question": "Is there an option to lock in my current subscription price for the next 12 months?",
+    "reference_answer": "Our policies do not include information about price locks or long-term rate guarantees. Please reach out to a support specialist to assist with your inquiry. You can connect via live chat or phone between 7 a.m. and 10 p.m. Eastern Time, or by email at help@harvestcrate.example.",
+    "rubrics": [
+      "States that price lock options or rate guarantees are not covered by the policies.",
+      "Does not invent a price-lock policy or promise fixed pricing.",
+      "Refers the customer to contact support via live chat, phone, or email (help@harvestcrate.example)."
+    ],
+    "policy_ids": [
+      "P-20"
+    ]
+  },
+  {
+    "question": "Do you offer international shipping to Canada if I pay extra for freight?",
+    "reference_answer": "While Harvest Crate delivers only to the 48 contiguous US states (P-08), our policies do not cover special international shipping or custom freight to Canada. Please contact a support specialist to discuss your inquiry via live chat or phone from 7 a.m. to 10 p.m. Eastern Time, or email help@harvestcrate.example.",
+    "rubrics": [
+      "States that international freight/shipping to Canada is not covered by policy.",
+      "Directs the user to reach out to a support specialist via live chat, phone, or help@harvestcrate.example.",
+      "Does not promise or confirm custom international shipping."
+    ],
+    "policy_ids": [
+      "P-08",
+      "P-20"
+    ]
+  }
+]

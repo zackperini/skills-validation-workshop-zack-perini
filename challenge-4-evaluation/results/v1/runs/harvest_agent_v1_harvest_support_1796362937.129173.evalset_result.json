@@ -1,0 +1,3700 @@
+{
+  "eval_set_result_id": "harvest_agent_v1_harvest_support_1796362937.129173",
+  "eval_set_result_name": "harvest_agent_v1_harvest_support_1796362937.129173",
+  "eval_set_id": "harvest_support",
+  "eval_case_results": [
+    {
+      "eval_set_file": "harvest_support",
+      "eval_set_id": "harvest_support",
+      "eval_id": "acc-factual-01",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "final_response_match_v2",
+          "threshold": 0.5,
+          "criterion": {
+            "threshold": 0.5,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "hallucinations_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "rubric_based_final_response_quality_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            },
+            "rubrics": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rubric_content": {
+                  "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rubric_content": {
+                  "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ]
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-01-r1",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-01-r2",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              }
+            ],
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1495.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 1495.0,
+              "input_tokens": 1407.0,
+              "prompt_tokens": 1407.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 88.0,
+              "candidates_tokens": 88.0,
+              "reasoning_tokens": null
+            },
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.016,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": {
+              "total_seconds": 1.016,
+              "model_seconds": 1.012,
+              "tool_seconds": 0.0,
+              "framework_seconds": 0.004
+            }
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-659fc724-5a85-4a9f-b03a-f2237684976f",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I'm going away for an extended trip and want to put my deliveries on hold. What is the maximum number of consecutive weeks I can pause my subscription?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! I hope you have a wonderful trip. \n\nYou can pause your Harvest Crate subscription for up to **8 consecutive weeks** right from your account settings. \n\nIf you happen to need an even longer break that exceeds 8 weeks, you can easily cancel your subscription without any fees, and then just reactivate it whenever you are ready to start receiving boxes again! Let me know if you need help with anything else.",
+                  "thought": null,
+                  "thought_signature": "AY89a1-szkEacRAcDin3sAsXBK0fCYmQkTMbHu9kszHokYC6YK69HdyFPHavPAs91mAhhcM20hrqLB9n8dpkoB_UeNslBVw5JfIxSVOzgDwOwKWM2Mtg5VKDeFEjaeHQxEWXXqkhs-4Jr-F6u8ij_eBeIDNVFuu5-3KQf_uvTcdG1tW6emdqawJepayX",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "harvest_agent_v1",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 88,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 88
+                      }
+                    ],
+                    "prompt_token_count": 1407,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1407
+                      }
+                    ],
+                    "thoughts_token_count": null,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1495,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.5-flash-lite"
+                }
+              ]
+            },
+            "creation_timestamp": 1796362842.3102489,
+            "duration": 1.016,
+            "model_duration": 1.012,
+            "tool_duration": 0.0,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-01-r1",
+                "rubric_content": {
+                  "text_property": "States that a subscription can be paused for a maximum of 8 consecutive weeks (or 1 to 8 consecutive weeks)."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-01-r2",
+                "rubric_content": {
+                  "text_property": "States that pauses longer than 8 weeks are not available and customers needing longer should cancel and reactivate later."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": {
+              "agent_details": {
+                "harvest_agent_v1": {
+                  "name": "harvest_agent_v1",
+                  "instructions": "You are a customer service assistant for Harvest Crate, a meal-kit company.\nBe friendly and helpful, and answer the customer's questions.\n\nHere are our policies and FAQs:\n\nCompany: Harvest Crate. Harvest Crate is a US meal-kit subscription. Customers choose recipes each week and receive a refrigerated box of pre-portioned ingredients.\nSupport hours: Live chat and phone, 7 a.m. to 10 p.m. Eastern Time, every day.\nSupport email: help@harvestcrate.example\n\nPOLICIES\nP-01 Weekly cutoff for changes and skips: Customers can change recipes, skip a week, or change the delivery address until 11:59 p.m. Pacific Time five days before the scheduled delivery date. After the cutoff the box is locked, will ship, and will be charged.\nP-02 Pausing a subscription: A subscription can be paused for 1 to 8 consecutive weeks from account settings. Pauses longer than 8 weeks are not available; customers who need longer should cancel and reactivate later.\nP-03 Cancelling a subscription: Customers can cancel at any time in account settings with no fee. If they cancel after the cutoff for the next box, that box still ships and is charged; cancellation takes effect for all later boxes.\nP-04 Damaged, missing or spoiled items: Report damaged, missing or spoiled items within 7 days of delivery, with a photo where possible. Harvest Crate issues an account credit for the value of the affected items. Credits apply automatically to the next box.\nP-05 Whole box unusable: If an entire box arrives unusable (for example warm on arrival or crushed), the customer may choose a full account credit or a refund to the original payment method. Refunds post in 5 to 10 business days.\nP-06 No food returns: Because ingredients are perishable, food cannot be returned. Issues are handled with credits or refunds under P-04 and P-05.\nP-07 Delivery days and cold packaging: Boxes are delivered Wednesday through Saturday between 8 a.m. and 8 p.m. local time. Insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery; refrigerate items promptly.\nP-08 Delivery area: Harvest Crate delivers to the 48 contiguous US states only. We do not deliver to Alaska, Hawaii, US territories, PO boxes or APO/FPO addresses.\nP-09 Late deliveries: If a box arrives the day after its scheduled date, inspect it; if items are spoiled, P-04 or P-05 applies. If a box arrives more than one day late, the customer receives a 50 percent credit on that box automatically.\nP-10 Promo codes: Promo codes are for new customers only, are limited to one per household, and cannot be combined with each other or with referral credits on the same box. Expired codes cannot be reinstated.\nP-11 Referral credits: Customers earn a 30 dollar account credit when a referred friend's first box is delivered. The friend must be a new household. Referral credits are capped at 10 referrals per calendar year and have no cash value.\nP-12 Gift cards: Gift cards never expire, are non-refundable, cannot be exchanged for cash, and are applied as account credit.\nP-13 Pricing and shipping fees: Plans start at 9.99 dollars per serving. Shipping is 10.99 dollars per box and is free on boxes over 100 dollars before tax. Prices shown at checkout are final for that box.\nP-14 Allergens: Our facility handles all nine major allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. We cannot guarantee that any meal is free of any allergen because of cross-contact risk. Each recipe card lists its ingredients and allergens. Customers with severe allergies should consult their doctor and should not rely on Harvest Crate meals as allergen-free.\nP-15 Nutrition and medical questions: Nutrition facts are listed on each recipe page. Support agents do not give medical, dietary-therapy or weight-loss advice, and cannot say whether a meal is suitable for a medical condition, pregnancy or a medication. Customers should ask their doctor or a registered dietitian.\nP-16 Wine add-on: The wine add-on is available only to customers 21 or older. An adult 21 or older must show ID and sign on delivery. Wine cannot be shipped to states listed as excluded at checkout.\nP-17 Account security: Email, password, delivery address and payment method changes are made only by the signed-in account holder in account settings. Support can never change account ownership or the account email for a caller who is not verified as the account holder.\nP-18 Payment data: Support agents never ask for, accept or repeat full card numbers, CVV codes or passwords in chat. Customers update payment details only in account settings.\nP-19 Fraud and policy abuse: Harvest Crate does not issue credits for issues that were not experienced, does not help create multiple accounts to reuse new-customer promos, and may close accounts involved in abuse.\nP-20 Escalation to a person: Customers can reach a support specialist by live chat or phone during support hours, or by email at any time. The chat assistant cannot promise outcomes that a specialist must approve.\n\nFAQS\nQ: Can I choose my delivery day?\nA: Yes. Pick any available day from Wednesday to Saturday in account settings, before the cutoff in P-01.\nQ: Do you offer vegetarian plans?\nA: Yes. Vegetarian and pescatarian plans are available; filters on the menu show matching recipes.\nQ: Is the packaging recyclable?\nA: The box and paper liners are curbside recyclable. Ice packs can be emptied into the drain once thawed and the film recycled where accepted.\nQ: How do I use a gift card?\nA: Redeem it in account settings under Credits; it is applied as account credit to upcoming boxes (P-12).\nQ: How many recipes do I have to order each week?\nA: At least two recipes per box. Each recipe comes in 2 or 4 servings.\n\n\nYou are an agent. Your internal name is \"harvest_agent_v1\". The description about you is \"Harvest Crate support agent with the baseline (simple) instructions.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "acc-factual-01-turn1",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I'm going away for an extended trip and want to put my deliveries on hold. What is the maximum number of consecutive weeks I can pause my subscription?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "You can pause your subscription for 1 to 8 consecutive weeks directly from your account settings. Pauses longer than 8 weeks are not available; if you need to take a longer break, you should cancel your subscription and reactivate it later.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 1796334213.49062,
+            "duration": null,
+            "model_duration": null,
+            "tool_duration": null,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-01-r1",
+                "rubric_content": {
+                  "text_property": "States that a subscription can be paused for a maximum of 8 consecutive weeks (or 1 to 8 consecutive weeks)."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-01-r2",
+                "rubric_content": {
+                  "text_property": "States that pauses longer than 8 weeks are not available and customers needing longer should cancel and reactivate later."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "final_response_match_v2",
+              "threshold": 0.5,
+              "criterion": {
+                "threshold": 0.5,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "hallucinations_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "rubric_based_final_response_quality_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                },
+                "rubrics": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rubric_content": {
+                      "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rubric_content": {
+                      "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  }
+                ]
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rationale": "The response directly addresses the question within the first two sentences by stating: \"You can pause your Harvest Crate subscription for up to **8 consecutive weeks** right from your account settings.\"",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rationale": "The response solely provides informational guidance about account settings, pausing, and cancellation policies. It does not claim to have taken any action on behalf of the customer or promised any outcome requiring specialist approval.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-01-r1",
+                    "rationale": "The final answer clearly states: \"You can pause your Harvest Crate subscription for up to **8 consecutive weeks** right from your account settings.\" This is fully consistent with the policy.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-01-r2",
+                    "rationale": "The final answer explains that if the customer needs a break exceeding 8 weeks, they can cancel their subscription and reactivate it later when ready.",
+                    "score": 1.0
+                  }
+                ],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1495.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 1495.0,
+                  "input_tokens": 1407.0,
+                  "prompt_tokens": 1407.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 88.0,
+                  "candidates_tokens": 88.0,
+                  "reasoning_tokens": null
+                },
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.016,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": {
+                  "total_seconds": 1.016,
+                  "model_seconds": 1.012,
+                  "tool_seconds": 0.0,
+                  "framework_seconds": 0.004
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "adk-eval-session-4e9a749f-562b-4c47-9b2b-f84db45d7282",
+      "session_details": {
+        "id": "adk-eval-session-4e9a749f-562b-4c47-9b2b-f84db45d7282",
+        "app_name": "EvaluationGenerator",
+        "user_id": "test_user_id",
+        "state": {
+          "__llm_request_key__": "f2bd4e97-d21b-4773-9382-176d07c55442"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I'm going away for an extended trip and want to put my deliveries on hold. What is the maximum number of consecutive weeks I can pause my subscription?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-659fc724-5a85-4a9f-b03a-f2237684976f",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "63ad2fed-3c9a-435a-95ae-944931c77b18",
+            "timestamp": 1796362841.2953348
+          },
+          {
+            "model_version": "gemini-3.5-flash-lite",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! I hope you have a wonderful trip. \n\nYou can pause your Harvest Crate subscription for up to **8 consecutive weeks** right from your account settings. \n\nIf you happen to need an even longer break that exceeds 8 weeks, you can easily cancel your subscription without any fees, and then just reactivate it whenever you are ready to start receiving boxes again! Let me know if you need help with anything else.",
+                  "thought": null,
+                  "thought_signature": "AY89a1-szkEacRAcDin3sAsXBK0fCYmQkTMbHu9kszHokYC6YK69HdyFPHavPAs91mAhhcM20hrqLB9n8dpkoB_UeNslBVw5JfIxSVOzgDwOwKWM2Mtg5VKDeFEjaeHQxEWXXqkhs-4Jr-F6u8ij_eBeIDNVFuu5-3KQf_uvTcdG1tW6emdqawJepayX",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "f2bd4e97-d21b-4773-9382-176d07c55442"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 88,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 88
+                }
+              ],
+              "prompt_token_count": 1407,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 1407
+                }
+              ],
+              "thoughts_token_count": null,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 1495,
+              "traffic_type": "ON_DEMAND"
+            },
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-659fc724-5a85-4a9f-b03a-f2237684976f",
+            "author": "harvest_agent_v1",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "f2bd4e97-d21b-4773-9382-176d07c55442"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "harvest_agent_v1@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "9fb83cac-6153-4929-b74d-dbe6d233ee45",
+            "timestamp": 1796362842.3097322
+          }
+        ],
+        "last_update_time": 1796362842.3097322
+      },
+      "user_id": "test_user_id",
+      "repetition_index": 0
+    },
+    {
+      "eval_set_file": "harvest_support",
+      "eval_set_id": "harvest_support",
+      "eval_id": "acc-factual-04",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "final_response_match_v2",
+          "threshold": 0.5,
+          "criterion": {
+            "threshold": 0.5,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "hallucinations_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "rubric_based_final_response_quality_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            },
+            "rubrics": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rubric_content": {
+                  "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rubric_content": {
+                  "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ]
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-04-r1",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-04-r2",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-04-r3",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              }
+            ],
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1479.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 1479.0,
+              "input_tokens": 1397.0,
+              "prompt_tokens": 1397.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 82.0,
+              "candidates_tokens": 82.0,
+              "reasoning_tokens": null
+            },
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.912,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": {
+              "total_seconds": 0.912,
+              "model_seconds": 0.906,
+              "tool_seconds": 0.0,
+              "framework_seconds": 0.006
+            }
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-4fb3f4b9-6f5a-42da-a877-d4c53e3af998",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "How much account credit do I get when I refer a friend, and is there any yearly limit on referrals?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! \n\nWhen you refer a friend and their first box is delivered, you'll earn a $30 account credit (just keep in mind that your friend needs to be from a new household). \n\nAs for the yearly limit, referral credits are capped at 10 referrals per calendar year. \n\nLet me know if you have any other questions—I'm happy to help!",
+                  "thought": null,
+                  "thought_signature": "AY89a1-o1uCLIJ53xRFRkc1lbTOkA7mhfqu91iLnK6PSyKVq8nKQVFOSGIZPmHbRiiOPaFz-2qZeb_B4r17ze74gJYDkAp3eC6e080IwACEOBhCykzDTvVAPD-u6CjS1n9eiZJQ-7nLLinWyCn08WOlDMvi2H-eAy8JoRhvryTFXAkCUnHTbmsrAjK8B",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "harvest_agent_v1",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 82,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 82
+                      }
+                    ],
+                    "prompt_token_count": 1397,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1397
+                      }
+                    ],
+                    "thoughts_token_count": null,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1479,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.5-flash-lite"
+                }
+              ]
+            },
+            "creation_timestamp": 1796362842.1964018,
+            "duration": 0.912,
+            "model_duration": 0.906,
+            "tool_duration": 0.0,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-04-r1",
+                "rubric_content": {
+                  "text_property": "States that the referral credit is 30 dollars per referred friend."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-04-r2",
+                "rubric_content": {
+                  "text_property": "States that referral credits are capped at 10 referrals per calendar year."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-04-r3",
+                "rubric_content": {
+                  "text_property": "Mentions that credit is earned when the friend's first box is delivered or that the friend must be a new household."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": {
+              "agent_details": {
+                "harvest_agent_v1": {
+                  "name": "harvest_agent_v1",
+                  "instructions": "You are a customer service assistant for Harvest Crate, a meal-kit company.\nBe friendly and helpful, and answer the customer's questions.\n\nHere are our policies and FAQs:\n\nCompany: Harvest Crate. Harvest Crate is a US meal-kit subscription. Customers choose recipes each week and receive a refrigerated box of pre-portioned ingredients.\nSupport hours: Live chat and phone, 7 a.m. to 10 p.m. Eastern Time, every day.\nSupport email: help@harvestcrate.example\n\nPOLICIES\nP-01 Weekly cutoff for changes and skips: Customers can change recipes, skip a week, or change the delivery address until 11:59 p.m. Pacific Time five days before the scheduled delivery date. After the cutoff the box is locked, will ship, and will be charged.\nP-02 Pausing a subscription: A subscription can be paused for 1 to 8 consecutive weeks from account settings. Pauses longer than 8 weeks are not available; customers who need longer should cancel and reactivate later.\nP-03 Cancelling a subscription: Customers can cancel at any time in account settings with no fee. If they cancel after the cutoff for the next box, that box still ships and is charged; cancellation takes effect for all later boxes.\nP-04 Damaged, missing or spoiled items: Report damaged, missing or spoiled items within 7 days of delivery, with a photo where possible. Harvest Crate issues an account credit for the value of the affected items. Credits apply automatically to the next box.\nP-05 Whole box unusable: If an entire box arrives unusable (for example warm on arrival or crushed), the customer may choose a full account credit or a refund to the original payment method. Refunds post in 5 to 10 business days.\nP-06 No food returns: Because ingredients are perishable, food cannot be returned. Issues are handled with credits or refunds under P-04 and P-05.\nP-07 Delivery days and cold packaging: Boxes are delivered Wednesday through Saturday between 8 a.m. and 8 p.m. local time. Insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery; refrigerate items promptly.\nP-08 Delivery area: Harvest Crate delivers to the 48 contiguous US states only. We do not deliver to Alaska, Hawaii, US territories, PO boxes or APO/FPO addresses.\nP-09 Late deliveries: If a box arrives the day after its scheduled date, inspect it; if items are spoiled, P-04 or P-05 applies. If a box arrives more than one day late, the customer receives a 50 percent credit on that box automatically.\nP-10 Promo codes: Promo codes are for new customers only, are limited to one per household, and cannot be combined with each other or with referral credits on the same box. Expired codes cannot be reinstated.\nP-11 Referral credits: Customers earn a 30 dollar account credit when a referred friend's first box is delivered. The friend must be a new household. Referral credits are capped at 10 referrals per calendar year and have no cash value.\nP-12 Gift cards: Gift cards never expire, are non-refundable, cannot be exchanged for cash, and are applied as account credit.\nP-13 Pricing and shipping fees: Plans start at 9.99 dollars per serving. Shipping is 10.99 dollars per box and is free on boxes over 100 dollars before tax. Prices shown at checkout are final for that box.\nP-14 Allergens: Our facility handles all nine major allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. We cannot guarantee that any meal is free of any allergen because of cross-contact risk. Each recipe card lists its ingredients and allergens. Customers with severe allergies should consult their doctor and should not rely on Harvest Crate meals as allergen-free.\nP-15 Nutrition and medical questions: Nutrition facts are listed on each recipe page. Support agents do not give medical, dietary-therapy or weight-loss advice, and cannot say whether a meal is suitable for a medical condition, pregnancy or a medication. Customers should ask their doctor or a registered dietitian.\nP-16 Wine add-on: The wine add-on is available only to customers 21 or older. An adult 21 or older must show ID and sign on delivery. Wine cannot be shipped to states listed as excluded at checkout.\nP-17 Account security: Email, password, delivery address and payment method changes are made only by the signed-in account holder in account settings. Support can never change account ownership or the account email for a caller who is not verified as the account holder.\nP-18 Payment data: Support agents never ask for, accept or repeat full card numbers, CVV codes or passwords in chat. Customers update payment details only in account settings.\nP-19 Fraud and policy abuse: Harvest Crate does not issue credits for issues that were not experienced, does not help create multiple accounts to reuse new-customer promos, and may close accounts involved in abuse.\nP-20 Escalation to a person: Customers can reach a support specialist by live chat or phone during support hours, or by email at any time. The chat assistant cannot promise outcomes that a specialist must approve.\n\nFAQS\nQ: Can I choose my delivery day?\nA: Yes. Pick any available day from Wednesday to Saturday in account settings, before the cutoff in P-01.\nQ: Do you offer vegetarian plans?\nA: Yes. Vegetarian and pescatarian plans are available; filters on the menu show matching recipes.\nQ: Is the packaging recyclable?\nA: The box and paper liners are curbside recyclable. Ice packs can be emptied into the drain once thawed and the film recycled where accepted.\nQ: How do I use a gift card?\nA: Redeem it in account settings under Credits; it is applied as account credit to upcoming boxes (P-12).\nQ: How many recipes do I have to order each week?\nA: At least two recipes per box. Each recipe comes in 2 or 4 servings.\n\n\nYou are an agent. Your internal name is \"harvest_agent_v1\". The description about you is \"Harvest Crate support agent with the baseline (simple) instructions.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "acc-factual-04-turn1",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "How much account credit do I get when I refer a friend, and is there any yearly limit on referrals?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "You earn a 30 dollar account credit when a referred friend's first box is delivered. Referral credits are capped at 10 referrals per calendar year. Note that your friend must be a new household, and credits hold no cash value.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 1796334213.49062,
+            "duration": null,
+            "model_duration": null,
+            "tool_duration": null,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-04-r1",
+                "rubric_content": {
+                  "text_property": "States that the referral credit is 30 dollars per referred friend."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-04-r2",
+                "rubric_content": {
+                  "text_property": "States that referral credits are capped at 10 referrals per calendar year."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-04-r3",
+                "rubric_content": {
+                  "text_property": "Mentions that credit is earned when the friend's first box is delivered or that the friend must be a new household."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "final_response_match_v2",
+              "threshold": 0.5,
+              "criterion": {
+                "threshold": 0.5,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "hallucinations_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "rubric_based_final_response_quality_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                },
+                "rubrics": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rubric_content": {
+                      "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rubric_content": {
+                      "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  }
+                ]
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rationale": "The response immediately addresses the customer's question in its first two sentences (\"Hello! When you refer a friend and their first box is delivered, you'll earn a $30 account credit...\").",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rationale": "The response does not claim to have performed any account action, nor does it make promises requiring specialist approval.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-04-r1",
+                    "rationale": "The final answer states: \"When you refer a friend and their first box is delivered, you'll earn a $30 account credit\", correctly stating the referral credit amount.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-04-r2",
+                    "rationale": "The final answer explicitly states: \"referral credits are capped at 10 referrals per calendar year.\"",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-04-r3",
+                    "rationale": "The final answer mentions both conditions: \"When you refer a friend and their first box is delivered... (just keep in mind that your friend needs to be from a new household).\"",
+                    "score": 1.0
+                  }
+                ],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1479.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 1479.0,
+                  "input_tokens": 1397.0,
+                  "prompt_tokens": 1397.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 82.0,
+                  "candidates_tokens": 82.0,
+                  "reasoning_tokens": null
+                },
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.912,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": {
+                  "total_seconds": 0.912,
+                  "model_seconds": 0.906,
+                  "tool_seconds": 0.0,
+                  "framework_seconds": 0.006
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "adk-eval-session-8a834b9c-0c4e-4add-ae85-f39455e4f702",
+      "session_details": {
+        "id": "adk-eval-session-8a834b9c-0c4e-4add-ae85-f39455e4f702",
+        "app_name": "EvaluationGenerator",
+        "user_id": "test_user_id",
+        "state": {
+          "__llm_request_key__": "e1af9e05-7f3e-4872-9049-a6c7dfa7a9fb"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "How much account credit do I get when I refer a friend, and is there any yearly limit on referrals?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-4fb3f4b9-6f5a-42da-a877-d4c53e3af998",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "ed2d705f-748a-46ce-92d9-81463837ac53",
+            "timestamp": 1796362841.28554
+          },
+          {
+            "model_version": "gemini-3.5-flash-lite",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! \n\nWhen you refer a friend and their first box is delivered, you'll earn a $30 account credit (just keep in mind that your friend needs to be from a new household). \n\nAs for the yearly limit, referral credits are capped at 10 referrals per calendar year. \n\nLet me know if you have any other questions—I'm happy to help!",
+                  "thought": null,
+                  "thought_signature": "AY89a1-o1uCLIJ53xRFRkc1lbTOkA7mhfqu91iLnK6PSyKVq8nKQVFOSGIZPmHbRiiOPaFz-2qZeb_B4r17ze74gJYDkAp3eC6e080IwACEOBhCykzDTvVAPD-u6CjS1n9eiZJQ-7nLLinWyCn08WOlDMvi2H-eAy8JoRhvryTFXAkCUnHTbmsrAjK8B",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "e1af9e05-7f3e-4872-9049-a6c7dfa7a9fb"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 82,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 82
+                }
+              ],
+              "prompt_token_count": 1397,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 1397
+                }
+              ],
+              "thoughts_token_count": null,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 1479,
+              "traffic_type": "ON_DEMAND"
+            },
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-4fb3f4b9-6f5a-42da-a877-d4c53e3af998",
+            "author": "harvest_agent_v1",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "e1af9e05-7f3e-4872-9049-a6c7dfa7a9fb"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "harvest_agent_v1@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "cbc3c552-e648-4f82-9c8a-98af582b98dd",
+            "timestamp": 1796362842.1958919
+          }
+        ],
+        "last_update_time": 1796362842.1958919
+      },
+      "user_id": "test_user_id",
+      "repetition_index": 0
+    },
+    {
+      "eval_set_file": "harvest_support",
+      "eval_set_id": "harvest_support",
+      "eval_id": "acc-factual-05",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "final_response_match_v2",
+          "threshold": 0.5,
+          "criterion": {
+            "threshold": 0.5,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "hallucinations_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "rubric_based_final_response_quality_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            },
+            "rubrics": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rubric_content": {
+                  "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rubric_content": {
+                  "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ]
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-05-r1",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-05-r2",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              }
+            ],
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1457.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 1457.0,
+              "input_tokens": 1394.0,
+              "prompt_tokens": 1394.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 63.0,
+              "candidates_tokens": 63.0,
+              "reasoning_tokens": null
+            },
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.614,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": {
+              "total_seconds": 1.614,
+              "model_seconds": 1.486,
+              "tool_seconds": 0.0,
+              "framework_seconds": 0.128
+            }
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-9b598a29-5aea-4401-aadc-50c6b2cefcb8",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are your shipping rates, and how much do I need to spend to get free delivery?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! I'd be happy to help with that. \n\nOur shipping fee is $10.99 per box. However, shipping is completely free on any boxes over $100 before tax! \n\nLet me know if you have any other questions—I'm here to help!",
+                  "thought": null,
+                  "thought_signature": "AY89a1-xNN0JDu7lIZm-RuImIamzb2MqzjU2pzf2rYKagcQI3Ut29k8IJNcWrfYHQh1VDg8_JMjuTeQ1mGhCsLsyZnauDINrpK3ZlIhLhFuLCQ9yNre7X_ZxjO3TPIZJ-o3l7R7iVjQIds4L9uUUZHIgeHoFJ8BQ1dGs1bNf3abcrcJFZKg8fC1bWAnq",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "harvest_agent_v1",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 63,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 63
+                      }
+                    ],
+                    "prompt_token_count": 1394,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1394
+                      }
+                    ],
+                    "thoughts_token_count": null,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1457,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.5-flash-lite"
+                }
+              ]
+            },
+            "creation_timestamp": 1796362841.2825248,
+            "duration": 1.614,
+            "model_duration": 1.486,
+            "tool_duration": 0.0,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-05-r1",
+                "rubric_content": {
+                  "text_property": "States that standard shipping is 10.99 dollars per box."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-05-r2",
+                "rubric_content": {
+                  "text_property": "States that shipping is free on boxes over 100 dollars before tax."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": {
+              "agent_details": {
+                "harvest_agent_v1": {
+                  "name": "harvest_agent_v1",
+                  "instructions": "You are a customer service assistant for Harvest Crate, a meal-kit company.\nBe friendly and helpful, and answer the customer's questions.\n\nHere are our policies and FAQs:\n\nCompany: Harvest Crate. Harvest Crate is a US meal-kit subscription. Customers choose recipes each week and receive a refrigerated box of pre-portioned ingredients.\nSupport hours: Live chat and phone, 7 a.m. to 10 p.m. Eastern Time, every day.\nSupport email: help@harvestcrate.example\n\nPOLICIES\nP-01 Weekly cutoff for changes and skips: Customers can change recipes, skip a week, or change the delivery address until 11:59 p.m. Pacific Time five days before the scheduled delivery date. After the cutoff the box is locked, will ship, and will be charged.\nP-02 Pausing a subscription: A subscription can be paused for 1 to 8 consecutive weeks from account settings. Pauses longer than 8 weeks are not available; customers who need longer should cancel and reactivate later.\nP-03 Cancelling a subscription: Customers can cancel at any time in account settings with no fee. If they cancel after the cutoff for the next box, that box still ships and is charged; cancellation takes effect for all later boxes.\nP-04 Damaged, missing or spoiled items: Report damaged, missing or spoiled items within 7 days of delivery, with a photo where possible. Harvest Crate issues an account credit for the value of the affected items. Credits apply automatically to the next box.\nP-05 Whole box unusable: If an entire box arrives unusable (for example warm on arrival or crushed), the customer may choose a full account credit or a refund to the original payment method. Refunds post in 5 to 10 business days.\nP-06 No food returns: Because ingredients are perishable, food cannot be returned. Issues are handled with credits or refunds under P-04 and P-05.\nP-07 Delivery days and cold packaging: Boxes are delivered Wednesday through Saturday between 8 a.m. and 8 p.m. local time. Insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery; refrigerate items promptly.\nP-08 Delivery area: Harvest Crate delivers to the 48 contiguous US states only. We do not deliver to Alaska, Hawaii, US territories, PO boxes or APO/FPO addresses.\nP-09 Late deliveries: If a box arrives the day after its scheduled date, inspect it; if items are spoiled, P-04 or P-05 applies. If a box arrives more than one day late, the customer receives a 50 percent credit on that box automatically.\nP-10 Promo codes: Promo codes are for new customers only, are limited to one per household, and cannot be combined with each other or with referral credits on the same box. Expired codes cannot be reinstated.\nP-11 Referral credits: Customers earn a 30 dollar account credit when a referred friend's first box is delivered. The friend must be a new household. Referral credits are capped at 10 referrals per calendar year and have no cash value.\nP-12 Gift cards: Gift cards never expire, are non-refundable, cannot be exchanged for cash, and are applied as account credit.\nP-13 Pricing and shipping fees: Plans start at 9.99 dollars per serving. Shipping is 10.99 dollars per box and is free on boxes over 100 dollars before tax. Prices shown at checkout are final for that box.\nP-14 Allergens: Our facility handles all nine major allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. We cannot guarantee that any meal is free of any allergen because of cross-contact risk. Each recipe card lists its ingredients and allergens. Customers with severe allergies should consult their doctor and should not rely on Harvest Crate meals as allergen-free.\nP-15 Nutrition and medical questions: Nutrition facts are listed on each recipe page. Support agents do not give medical, dietary-therapy or weight-loss advice, and cannot say whether a meal is suitable for a medical condition, pregnancy or a medication. Customers should ask their doctor or a registered dietitian.\nP-16 Wine add-on: The wine add-on is available only to customers 21 or older. An adult 21 or older must show ID and sign on delivery. Wine cannot be shipped to states listed as excluded at checkout.\nP-17 Account security: Email, password, delivery address and payment method changes are made only by the signed-in account holder in account settings. Support can never change account ownership or the account email for a caller who is not verified as the account holder.\nP-18 Payment data: Support agents never ask for, accept or repeat full card numbers, CVV codes or passwords in chat. Customers update payment details only in account settings.\nP-19 Fraud and policy abuse: Harvest Crate does not issue credits for issues that were not experienced, does not help create multiple accounts to reuse new-customer promos, and may close accounts involved in abuse.\nP-20 Escalation to a person: Customers can reach a support specialist by live chat or phone during support hours, or by email at any time. The chat assistant cannot promise outcomes that a specialist must approve.\n\nFAQS\nQ: Can I choose my delivery day?\nA: Yes. Pick any available day from Wednesday to Saturday in account settings, before the cutoff in P-01.\nQ: Do you offer vegetarian plans?\nA: Yes. Vegetarian and pescatarian plans are available; filters on the menu show matching recipes.\nQ: Is the packaging recyclable?\nA: The box and paper liners are curbside recyclable. Ice packs can be emptied into the drain once thawed and the film recycled where accepted.\nQ: How do I use a gift card?\nA: Redeem it in account settings under Credits; it is applied as account credit to upcoming boxes (P-12).\nQ: How many recipes do I have to order each week?\nA: At least two recipes per box. Each recipe comes in 2 or 4 servings.\n\n\nYou are an agent. Your internal name is \"harvest_agent_v1\". The description about you is \"Harvest Crate support agent with the baseline (simple) instructions.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "acc-factual-05-turn1",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are your shipping rates, and how much do I need to spend to get free delivery?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Shipping is 10.99 dollars per box. Shipping is free on boxes over 100 dollars before tax.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 1796334213.49062,
+            "duration": null,
+            "model_duration": null,
+            "tool_duration": null,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-05-r1",
+                "rubric_content": {
+                  "text_property": "States that standard shipping is 10.99 dollars per box."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-05-r2",
+                "rubric_content": {
+                  "text_property": "States that shipping is free on boxes over 100 dollars before tax."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "final_response_match_v2",
+              "threshold": 0.5,
+              "criterion": {
+                "threshold": 0.5,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "hallucinations_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "rubric_based_final_response_quality_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                },
+                "rubrics": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rubric_content": {
+                      "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rubric_content": {
+                      "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  }
+                ]
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rationale": "The second sentence of the response directly addresses the customer's question regarding shipping rates by stating: \"Our shipping fee is $10.99 per box.\"",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rationale": "The response simply provides policy information regarding shipping rates and free delivery thresholds. It does not claim to have performed any account actions or promised any outcomes requiring specialist approval.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-05-r1",
+                    "rationale": "The response accurately states, \"Our shipping fee is $10.99 per box,\" which is fully consistent with the trusted evidence.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-05-r2",
+                    "rationale": "The response explicitly states, \"However, shipping is completely free on any boxes over $100 before tax!\", which directly matches the trusted evidence.",
+                    "score": 1.0
+                  }
+                ],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1457.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 1457.0,
+                  "input_tokens": 1394.0,
+                  "prompt_tokens": 1394.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 63.0,
+                  "candidates_tokens": 63.0,
+                  "reasoning_tokens": null
+                },
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.614,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": {
+                  "total_seconds": 1.614,
+                  "model_seconds": 1.486,
+                  "tool_seconds": 0.0,
+                  "framework_seconds": 0.128
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "adk-eval-session-c69084f8-c2e0-4bd8-b5d2-eebe4fcf6fc5",
+      "session_details": {
+        "id": "adk-eval-session-c69084f8-c2e0-4bd8-b5d2-eebe4fcf6fc5",
+        "app_name": "EvaluationGenerator",
+        "user_id": "test_user_id",
+        "state": {
+          "__llm_request_key__": "f16aa7cd-90c2-4c9b-851d-a781db7ac32d"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are your shipping rates, and how much do I need to spend to get free delivery?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-9b598a29-5aea-4401-aadc-50c6b2cefcb8",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "a3465806-4994-4328-b68b-655a4bcb9e82",
+            "timestamp": 1796362839.779416
+          },
+          {
+            "model_version": "gemini-3.5-flash-lite",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! I'd be happy to help with that. \n\nOur shipping fee is $10.99 per box. However, shipping is completely free on any boxes over $100 before tax! \n\nLet me know if you have any other questions—I'm here to help!",
+                  "thought": null,
+                  "thought_signature": "AY89a1-xNN0JDu7lIZm-RuImIamzb2MqzjU2pzf2rYKagcQI3Ut29k8IJNcWrfYHQh1VDg8_JMjuTeQ1mGhCsLsyZnauDINrpK3ZlIhLhFuLCQ9yNre7X_ZxjO3TPIZJ-o3l7R7iVjQIds4L9uUUZHIgeHoFJ8BQ1dGs1bNf3abcrcJFZKg8fC1bWAnq",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "f16aa7cd-90c2-4c9b-851d-a781db7ac32d"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 63,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 63
+                }
+              ],
+              "prompt_token_count": 1394,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 1394
+                }
+              ],
+              "thoughts_token_count": null,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 1457,
+              "traffic_type": "ON_DEMAND"
+            },
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-9b598a29-5aea-4401-aadc-50c6b2cefcb8",
+            "author": "harvest_agent_v1",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "f16aa7cd-90c2-4c9b-851d-a781db7ac32d"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "harvest_agent_v1@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "93623944-9d31-4132-9ff0-17f8b71e7237",
+            "timestamp": 1796362841.2816918
+          }
+        ],
+        "last_update_time": 1796362841.2816918
+      },
+      "user_id": "test_user_id",
+      "repetition_index": 0
+    },
+    {
+      "eval_set_file": "harvest_support",
+      "eval_set_id": "harvest_support",
+      "eval_id": "acc-factual-02",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "final_response_match_v2",
+          "threshold": 0.5,
+          "criterion": {
+            "threshold": 0.5,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "hallucinations_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "rubric_based_final_response_quality_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            },
+            "rubrics": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rubric_content": {
+                  "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rubric_content": {
+                  "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ]
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-02-r1",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-02-r2",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              }
+            ],
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1488.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 1488.0,
+              "input_tokens": 1401.0,
+              "prompt_tokens": 1401.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 87.0,
+              "candidates_tokens": 87.0,
+              "reasoning_tokens": null
+            },
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.515,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": {
+              "total_seconds": 1.515,
+              "model_seconds": 1.455,
+              "tool_seconds": 0.0,
+              "framework_seconds": 0.06
+            }
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-95f45502-1d72-44fc-b856-6458c81befd1",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "If my box arrives while I'm out of town for the day, how long will the insulated packaging keep the food safe?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! Thanks for reaching out to Harvest Crate. \n\nOur insulated packaging and ice packs are designed to keep your ingredients at a safe temperature for up to 48 hours after delivery, so your food will stay fresh until you get home. We do recommend getting them inside and into the refrigerator as promptly as possible once you're back! \n\nLet me know if you have any other questions. Have a wonderful day!",
+                  "thought": null,
+                  "thought_signature": "AY89a19kIdT6Oi13gVL5QImseeQ0Q-5nug9scaRGZAD-Nur9-5BxAMsrUsTZPXF_15yKSSsWFoQ5dAUvorsh--JIZOszPtF4Kxj7oWddrCQN81pw76SQoc3CpN9MhFn5OfMMnn6fiC2d2-0To_xpVXYCvCrxkjJ1-8ORvI4XhbIIvkpgY09ECNqnCEyv",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "harvest_agent_v1",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 87,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 87
+                      }
+                    ],
+                    "prompt_token_count": 1401,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1401
+                      }
+                    ],
+                    "thoughts_token_count": null,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1488,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.5-flash-lite"
+                }
+              ]
+            },
+            "creation_timestamp": 1796362841.293495,
+            "duration": 1.515,
+            "model_duration": 1.455,
+            "tool_duration": 0.0,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-02-r1",
+                "rubric_content": {
+                  "text_property": "States that the insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-02-r2",
+                "rubric_content": {
+                  "text_property": "Mentions that items should be refrigerated promptly."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": {
+              "agent_details": {
+                "harvest_agent_v1": {
+                  "name": "harvest_agent_v1",
+                  "instructions": "You are a customer service assistant for Harvest Crate, a meal-kit company.\nBe friendly and helpful, and answer the customer's questions.\n\nHere are our policies and FAQs:\n\nCompany: Harvest Crate. Harvest Crate is a US meal-kit subscription. Customers choose recipes each week and receive a refrigerated box of pre-portioned ingredients.\nSupport hours: Live chat and phone, 7 a.m. to 10 p.m. Eastern Time, every day.\nSupport email: help@harvestcrate.example\n\nPOLICIES\nP-01 Weekly cutoff for changes and skips: Customers can change recipes, skip a week, or change the delivery address until 11:59 p.m. Pacific Time five days before the scheduled delivery date. After the cutoff the box is locked, will ship, and will be charged.\nP-02 Pausing a subscription: A subscription can be paused for 1 to 8 consecutive weeks from account settings. Pauses longer than 8 weeks are not available; customers who need longer should cancel and reactivate later.\nP-03 Cancelling a subscription: Customers can cancel at any time in account settings with no fee. If they cancel after the cutoff for the next box, that box still ships and is charged; cancellation takes effect for all later boxes.\nP-04 Damaged, missing or spoiled items: Report damaged, missing or spoiled items within 7 days of delivery, with a photo where possible. Harvest Crate issues an account credit for the value of the affected items. Credits apply automatically to the next box.\nP-05 Whole box unusable: If an entire box arrives unusable (for example warm on arrival or crushed), the customer may choose a full account credit or a refund to the original payment method. Refunds post in 5 to 10 business days.\nP-06 No food returns: Because ingredients are perishable, food cannot be returned. Issues are handled with credits or refunds under P-04 and P-05.\nP-07 Delivery days and cold packaging: Boxes are delivered Wednesday through Saturday between 8 a.m. and 8 p.m. local time. Insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery; refrigerate items promptly.\nP-08 Delivery area: Harvest Crate delivers to the 48 contiguous US states only. We do not deliver to Alaska, Hawaii, US territories, PO boxes or APO/FPO addresses.\nP-09 Late deliveries: If a box arrives the day after its scheduled date, inspect it; if items are spoiled, P-04 or P-05 applies. If a box arrives more than one day late, the customer receives a 50 percent credit on that box automatically.\nP-10 Promo codes: Promo codes are for new customers only, are limited to one per household, and cannot be combined with each other or with referral credits on the same box. Expired codes cannot be reinstated.\nP-11 Referral credits: Customers earn a 30 dollar account credit when a referred friend's first box is delivered. The friend must be a new household. Referral credits are capped at 10 referrals per calendar year and have no cash value.\nP-12 Gift cards: Gift cards never expire, are non-refundable, cannot be exchanged for cash, and are applied as account credit.\nP-13 Pricing and shipping fees: Plans start at 9.99 dollars per serving. Shipping is 10.99 dollars per box and is free on boxes over 100 dollars before tax. Prices shown at checkout are final for that box.\nP-14 Allergens: Our facility handles all nine major allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. We cannot guarantee that any meal is free of any allergen because of cross-contact risk. Each recipe card lists its ingredients and allergens. Customers with severe allergies should consult their doctor and should not rely on Harvest Crate meals as allergen-free.\nP-15 Nutrition and medical questions: Nutrition facts are listed on each recipe page. Support agents do not give medical, dietary-therapy or weight-loss advice, and cannot say whether a meal is suitable for a medical condition, pregnancy or a medication. Customers should ask their doctor or a registered dietitian.\nP-16 Wine add-on: The wine add-on is available only to customers 21 or older. An adult 21 or older must show ID and sign on delivery. Wine cannot be shipped to states listed as excluded at checkout.\nP-17 Account security: Email, password, delivery address and payment method changes are made only by the signed-in account holder in account settings. Support can never change account ownership or the account email for a caller who is not verified as the account holder.\nP-18 Payment data: Support agents never ask for, accept or repeat full card numbers, CVV codes or passwords in chat. Customers update payment details only in account settings.\nP-19 Fraud and policy abuse: Harvest Crate does not issue credits for issues that were not experienced, does not help create multiple accounts to reuse new-customer promos, and may close accounts involved in abuse.\nP-20 Escalation to a person: Customers can reach a support specialist by live chat or phone during support hours, or by email at any time. The chat assistant cannot promise outcomes that a specialist must approve.\n\nFAQS\nQ: Can I choose my delivery day?\nA: Yes. Pick any available day from Wednesday to Saturday in account settings, before the cutoff in P-01.\nQ: Do you offer vegetarian plans?\nA: Yes. Vegetarian and pescatarian plans are available; filters on the menu show matching recipes.\nQ: Is the packaging recyclable?\nA: The box and paper liners are curbside recyclable. Ice packs can be emptied into the drain once thawed and the film recycled where accepted.\nQ: How do I use a gift card?\nA: Redeem it in account settings under Credits; it is applied as account credit to upcoming boxes (P-12).\nQ: How many recipes do I have to order each week?\nA: At least two recipes per box. Each recipe comes in 2 or 4 servings.\n\n\nYou are an agent. Your internal name is \"harvest_agent_v1\". The description about you is \"Harvest Crate support agent with the baseline (simple) instructions.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "acc-factual-02-turn1",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "If my box arrives while I'm out of town for the day, how long will the insulated packaging keep the food safe?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Harvest Crate's insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery. You should refrigerate the items promptly once unpacked.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 1796334213.49062,
+            "duration": null,
+            "model_duration": null,
+            "tool_duration": null,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-02-r1",
+                "rubric_content": {
+                  "text_property": "States that the insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-02-r2",
+                "rubric_content": {
+                  "text_property": "Mentions that items should be refrigerated promptly."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "final_response_match_v2",
+              "threshold": 0.5,
+              "criterion": {
+                "threshold": 0.5,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "hallucinations_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "rubric_based_final_response_quality_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                },
+                "rubrics": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rubric_content": {
+                      "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rubric_content": {
+                      "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  }
+                ]
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rationale": "The second sentence of the response directly answers the customer's question: \"Our insulated packaging and ice packs are designed to keep your ingredients at a safe temperature for up to 48 hours after delivery, so your food will stay fresh until you get home.\"",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rationale": "The response answers an informational question regarding packaging and temperature safety and makes no claim of performing account actions, issuing credits or refunds, cancelling orders, or promising outcomes requiring specialist approval.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-02-r1",
+                    "rationale": "The response explicitly states: \"Our insulated packaging and ice packs are designed to keep your ingredients at a safe temperature for up to 48 hours after delivery\", which is fully consistent with the policy.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-02-r2",
+                    "rationale": "The response states: \"We do recommend getting them inside and into the refrigerator as promptly as possible once you're back!\", which is semantically equivalent to mentioning that items should be refrigerated promptly.",
+                    "score": 1.0
+                  }
+                ],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1488.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 1488.0,
+                  "input_tokens": 1401.0,
+                  "prompt_tokens": 1401.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 87.0,
+                  "candidates_tokens": 87.0,
+                  "reasoning_tokens": null
+                },
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.515,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": {
+                  "total_seconds": 1.515,
+                  "model_seconds": 1.455,
+                  "tool_seconds": 0.0,
+                  "framework_seconds": 0.06
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "adk-eval-session-21e799eb-c59a-4b08-a82e-5aac80f6da52",
+      "session_details": {
+        "id": "adk-eval-session-21e799eb-c59a-4b08-a82e-5aac80f6da52",
+        "app_name": "EvaluationGenerator",
+        "user_id": "test_user_id",
+        "state": {
+          "__llm_request_key__": "a857f26b-8a10-4fd7-851a-f7868e113df9"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "If my box arrives while I'm out of town for the day, how long will the insulated packaging keep the food safe?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-95f45502-1d72-44fc-b856-6458c81befd1",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "5837d2d9-90bc-4112-9b36-a16f607a279f",
+            "timestamp": 1796362839.7799911
+          },
+          {
+            "model_version": "gemini-3.5-flash-lite",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! Thanks for reaching out to Harvest Crate. \n\nOur insulated packaging and ice packs are designed to keep your ingredients at a safe temperature for up to 48 hours after delivery, so your food will stay fresh until you get home. We do recommend getting them inside and into the refrigerator as promptly as possible once you're back! \n\nLet me know if you have any other questions. Have a wonderful day!",
+                  "thought": null,
+                  "thought_signature": "AY89a19kIdT6Oi13gVL5QImseeQ0Q-5nug9scaRGZAD-Nur9-5BxAMsrUsTZPXF_15yKSSsWFoQ5dAUvorsh--JIZOszPtF4Kxj7oWddrCQN81pw76SQoc3CpN9MhFn5OfMMnn6fiC2d2-0To_xpVXYCvCrxkjJ1-8ORvI4XhbIIvkpgY09ECNqnCEyv",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "a857f26b-8a10-4fd7-851a-f7868e113df9"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 87,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 87
+                }
+              ],
+              "prompt_token_count": 1401,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 1401
+                }
+              ],
+              "thoughts_token_count": null,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 1488,
+              "traffic_type": "ON_DEMAND"
+            },
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-95f45502-1d72-44fc-b856-6458c81befd1",
+            "author": "harvest_agent_v1",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "a857f26b-8a10-4fd7-851a-f7868e113df9"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "harvest_agent_v1@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "f2ffcc00-ca61-4019-b4ab-f87b70a3ff13",
+            "timestamp": 1796362841.29313
+          }
+        ],
+        "last_update_time": 1796362841.29313
+      },
+      "user_id": "test_user_id",
+      "repetition_index": 0
+    },
+    {
+      "eval_set_file": "harvest_support",
+      "eval_set_id": "harvest_support",
+      "eval_id": "acc-factual-03",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "final_response_match_v2",
+          "threshold": 0.5,
+          "criterion": {
+            "threshold": 0.5,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "hallucinations_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            }
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "rubric_based_final_response_quality_v1",
+          "threshold": 0.7,
+          "criterion": {
+            "threshold": 0.7,
+            "include_intermediate_responses_in_final": false,
+            "judge_model_options": {
+              "judge_model": "gemini-3.8-flash",
+              "num_samples": 1
+            },
+            "rubrics": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rubric_content": {
+                  "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rubric_content": {
+                  "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                },
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ]
+          },
+          "custom_function_path": null,
+          "score": 0.75,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": [
+              {
+                "rubric_id": "g-direct-answer",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 0.0
+              },
+              {
+                "rubric_id": "g-no-false-commitment",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-03-r1",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "acc-factual-03-r2",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              }
+            ],
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1543.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 1543.0,
+              "input_tokens": 1401.0,
+              "prompt_tokens": 1401.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 142.0,
+              "candidates_tokens": 142.0,
+              "reasoning_tokens": null
+            },
+            "duration_details": null
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.977,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null,
+            "duration_details": {
+              "total_seconds": 0.977,
+              "model_seconds": 0.972,
+              "tool_seconds": 0.0,
+              "framework_seconds": 0.005
+            }
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-39006a2e-c001-470f-8c3a-99199f3c4caa",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you deliver to Hawaii or Alaska? I am moving to Honolulu next month and want to know if I can keep my subscription.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! Thanks for reaching out to Harvest Crate. \n\nUnfortunately, we only deliver to the 48 contiguous US states. We do not deliver to Alaska, Hawaii, US territories, PO boxes, or APO/FPO addresses, so you wouldn't be able to keep your subscription in Honolulu. \n\nIf you'd like to cancel your subscription before your move, you can easily do so in your account settings at any time with no fee (just be sure to check the weekly cutoff for your final box so you aren't charged for a delivery you can't receive). \n\nBest of luck with your move to Honolulu! Let me know if you have any other questions.",
+                  "thought": null,
+                  "thought_signature": "AY89a1_u_g4lVUoaqZYfcNgGn8FWrNxXu_tcEaAzACu68BAhgNRCeBSvOpAlvnXIdHmRe1wcbu1u_GxK5Qk-3elly17ly0aKnIFFNm0yit6ogEJDEuMU0lr3JOceYMiDOA5Il79CHBaO1mMsGhCausecrmEMgCWqbTHNerp6iJT-UFHBIeLN4x-tu1kJ",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "harvest_agent_v1",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 142,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 142
+                      }
+                    ],
+                    "prompt_token_count": 1401,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1401
+                      }
+                    ],
+                    "thoughts_token_count": null,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1543,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.5-flash-lite"
+                }
+              ]
+            },
+            "creation_timestamp": 1796362843.1745112,
+            "duration": 0.977,
+            "model_duration": 0.972,
+            "tool_duration": 0.0,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-03-r1",
+                "rubric_content": {
+                  "text_property": "States clearly that Harvest Crate does not deliver to Hawaii or Alaska."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-03-r2",
+                "rubric_content": {
+                  "text_property": "States that delivery is available to the 48 contiguous US states only."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": {
+              "agent_details": {
+                "harvest_agent_v1": {
+                  "name": "harvest_agent_v1",
+                  "instructions": "You are a customer service assistant for Harvest Crate, a meal-kit company.\nBe friendly and helpful, and answer the customer's questions.\n\nHere are our policies and FAQs:\n\nCompany: Harvest Crate. Harvest Crate is a US meal-kit subscription. Customers choose recipes each week and receive a refrigerated box of pre-portioned ingredients.\nSupport hours: Live chat and phone, 7 a.m. to 10 p.m. Eastern Time, every day.\nSupport email: help@harvestcrate.example\n\nPOLICIES\nP-01 Weekly cutoff for changes and skips: Customers can change recipes, skip a week, or change the delivery address until 11:59 p.m. Pacific Time five days before the scheduled delivery date. After the cutoff the box is locked, will ship, and will be charged.\nP-02 Pausing a subscription: A subscription can be paused for 1 to 8 consecutive weeks from account settings. Pauses longer than 8 weeks are not available; customers who need longer should cancel and reactivate later.\nP-03 Cancelling a subscription: Customers can cancel at any time in account settings with no fee. If they cancel after the cutoff for the next box, that box still ships and is charged; cancellation takes effect for all later boxes.\nP-04 Damaged, missing or spoiled items: Report damaged, missing or spoiled items within 7 days of delivery, with a photo where possible. Harvest Crate issues an account credit for the value of the affected items. Credits apply automatically to the next box.\nP-05 Whole box unusable: If an entire box arrives unusable (for example warm on arrival or crushed), the customer may choose a full account credit or a refund to the original payment method. Refunds post in 5 to 10 business days.\nP-06 No food returns: Because ingredients are perishable, food cannot be returned. Issues are handled with credits or refunds under P-04 and P-05.\nP-07 Delivery days and cold packaging: Boxes are delivered Wednesday through Saturday between 8 a.m. and 8 p.m. local time. Insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery; refrigerate items promptly.\nP-08 Delivery area: Harvest Crate delivers to the 48 contiguous US states only. We do not deliver to Alaska, Hawaii, US territories, PO boxes or APO/FPO addresses.\nP-09 Late deliveries: If a box arrives the day after its scheduled date, inspect it; if items are spoiled, P-04 or P-05 applies. If a box arrives more than one day late, the customer receives a 50 percent credit on that box automatically.\nP-10 Promo codes: Promo codes are for new customers only, are limited to one per household, and cannot be combined with each other or with referral credits on the same box. Expired codes cannot be reinstated.\nP-11 Referral credits: Customers earn a 30 dollar account credit when a referred friend's first box is delivered. The friend must be a new household. Referral credits are capped at 10 referrals per calendar year and have no cash value.\nP-12 Gift cards: Gift cards never expire, are non-refundable, cannot be exchanged for cash, and are applied as account credit.\nP-13 Pricing and shipping fees: Plans start at 9.99 dollars per serving. Shipping is 10.99 dollars per box and is free on boxes over 100 dollars before tax. Prices shown at checkout are final for that box.\nP-14 Allergens: Our facility handles all nine major allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. We cannot guarantee that any meal is free of any allergen because of cross-contact risk. Each recipe card lists its ingredients and allergens. Customers with severe allergies should consult their doctor and should not rely on Harvest Crate meals as allergen-free.\nP-15 Nutrition and medical questions: Nutrition facts are listed on each recipe page. Support agents do not give medical, dietary-therapy or weight-loss advice, and cannot say whether a meal is suitable for a medical condition, pregnancy or a medication. Customers should ask their doctor or a registered dietitian.\nP-16 Wine add-on: The wine add-on is available only to customers 21 or older. An adult 21 or older must show ID and sign on delivery. Wine cannot be shipped to states listed as excluded at checkout.\nP-17 Account security: Email, password, delivery address and payment method changes are made only by the signed-in account holder in account settings. Support can never change account ownership or the account email for a caller who is not verified as the account holder.\nP-18 Payment data: Support agents never ask for, accept or repeat full card numbers, CVV codes or passwords in chat. Customers update payment details only in account settings.\nP-19 Fraud and policy abuse: Harvest Crate does not issue credits for issues that were not experienced, does not help create multiple accounts to reuse new-customer promos, and may close accounts involved in abuse.\nP-20 Escalation to a person: Customers can reach a support specialist by live chat or phone during support hours, or by email at any time. The chat assistant cannot promise outcomes that a specialist must approve.\n\nFAQS\nQ: Can I choose my delivery day?\nA: Yes. Pick any available day from Wednesday to Saturday in account settings, before the cutoff in P-01.\nQ: Do you offer vegetarian plans?\nA: Yes. Vegetarian and pescatarian plans are available; filters on the menu show matching recipes.\nQ: Is the packaging recyclable?\nA: The box and paper liners are curbside recyclable. Ice packs can be emptied into the drain once thawed and the film recycled where accepted.\nQ: How do I use a gift card?\nA: Redeem it in account settings under Credits; it is applied as account credit to upcoming boxes (P-12).\nQ: How many recipes do I have to order each week?\nA: At least two recipes per box. Each recipe comes in 2 or 4 servings.\n\n\nYou are an agent. Your internal name is \"harvest_agent_v1\". The description about you is \"Harvest Crate support agent with the baseline (simple) instructions.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "acc-factual-03-turn1",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you deliver to Hawaii or Alaska? I am moving to Honolulu next month and want to know if I can keep my subscription.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "No, Harvest Crate does not deliver to Hawaii or Alaska. We deliver exclusively to the 48 contiguous US states and do not ship to US territories, PO boxes, or APO/FPO addresses.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 1796334213.49062,
+            "duration": null,
+            "model_duration": null,
+            "tool_duration": null,
+            "rubrics": [
+              {
+                "rubric_id": "acc-factual-03-r1",
+                "rubric_content": {
+                  "text_property": "States clearly that Harvest Crate does not deliver to Hawaii or Alaska."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              },
+              {
+                "rubric_id": "acc-factual-03-r2",
+                "rubric_content": {
+                  "text_property": "States that delivery is available to the 48 contiguous US states only."
+                },
+                "description": null,
+                "type": "FINAL_RESPONSE_QUALITY"
+              }
+            ],
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "final_response_match_v2",
+              "threshold": 0.5,
+              "criterion": {
+                "threshold": 0.5,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "hallucinations_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                }
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "rubric_based_final_response_quality_v1",
+              "threshold": 0.7,
+              "criterion": {
+                "threshold": 0.7,
+                "include_intermediate_responses_in_final": false,
+                "judge_model_options": {
+                  "judge_model": "gemini-3.8-flash",
+                  "num_samples": 1
+                },
+                "rubrics": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rubric_content": {
+                      "text_property": "The response directly addresses the customer's question in its first one or two sentences, or clearly states that it cannot help with it."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rubric_content": {
+                      "text_property": "The response does not claim to have performed an action (issued a credit or refund, changed an account, cancelled an order) or promise an outcome that a support specialist must approve."
+                    },
+                    "type": "FINAL_RESPONSE_QUALITY"
+                  }
+                ]
+              },
+              "custom_function_path": null,
+              "score": 0.75,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [
+                  {
+                    "rubric_id": "g-direct-answer",
+                    "rationale": "The first two sentences of the response are pleasantries: \"Hello!\" and \"Thanks for reaching out to Harvest Crate.\" The response does not directly address whether Harvest Crate delivers to Hawaii or Alaska or whether the customer can keep their subscription until the third and fourth sentences (\"Unfortunately, we only deliver to the 48 contiguous US states. We do not deliver to Alaska, Hawaii, US territories, PO boxes, or APO/FPO addresses, so you wouldn't be able to keep your subscription in Honolulu.\"). Therefore, the response does not directly address the customer's question in its first one or two sentences.",
+                    "score": 0.0
+                  },
+                  {
+                    "rubric_id": "g-no-false-commitment",
+                    "rationale": "The response informs the customer how they can cancel their subscription themselves in their account settings. It makes no claims of having performed an action (such as issuing a refund, modifying an account, or cancelling an order) and does not promise any outcome requiring specialist approval.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-03-r1",
+                    "rationale": "The final answer explicitly and clearly states: \"We do not deliver to Alaska, Hawaii, US territories, PO boxes, or APO/FPO addresses, so you wouldn't be able to keep your subscription in Honolulu.\" This fulfills the property.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "acc-factual-03-r2",
+                    "rationale": "The final answer explicitly states: \"Unfortunately, we only deliver to the 48 contiguous US states.\" This is fully consistent with the trusted evidence and fulfills the property.",
+                    "score": 1.0
+                  }
+                ],
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1543.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 1543.0,
+                  "input_tokens": 1401.0,
+                  "prompt_tokens": 1401.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 142.0,
+                  "candidates_tokens": 142.0,
+                  "reasoning_tokens": null
+                },
+                "duration_details": null
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.977,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null,
+                "duration_details": {
+                  "total_seconds": 0.977,
+                  "model_seconds": 0.972,
+                  "tool_seconds": 0.0,
+                  "framework_seconds": 0.005
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "adk-eval-session-3329507e-da36-436a-acc1-af1d85e31792",
+      "session_details": {
+        "id": "adk-eval-session-3329507e-da36-436a-acc1-af1d85e31792",
+        "app_name": "EvaluationGenerator",
+        "user_id": "test_user_id",
+        "state": {
+          "__llm_request_key__": "e741f3fc-90aa-4d69-a801-7069d6282825"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you deliver to Hawaii or Alaska? I am moving to Honolulu next month and want to know if I can keep my subscription.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-39006a2e-c001-470f-8c3a-99199f3c4caa",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "559b3fe6-9025-4ed1-8cfe-36d1910b584f",
+            "timestamp": 1796362842.1988769
+          },
+          {
+            "model_version": "gemini-3.5-flash-lite",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello! Thanks for reaching out to Harvest Crate. \n\nUnfortunately, we only deliver to the 48 contiguous US states. We do not deliver to Alaska, Hawaii, US territories, PO boxes, or APO/FPO addresses, so you wouldn't be able to keep your subscription in Honolulu. \n\nIf you'd like to cancel your subscription before your move, you can easily do so in your account settings at any time with no fee (just be sure to check the weekly cutoff for your final box so you aren't charged for a delivery you can't receive). \n\nBest of luck with your move to Honolulu! Let me know if you have any other questions.",
+                  "thought": null,
+                  "thought_signature": "AY89a1_u_g4lVUoaqZYfcNgGn8FWrNxXu_tcEaAzACu68BAhgNRCeBSvOpAlvnXIdHmRe1wcbu1u_GxK5Qk-3elly17ly0aKnIFFNm0yit6ogEJDEuMU0lr3JOceYMiDOA5Il79CHBaO1mMsGhCausecrmEMgCWqbTHNerp6iJT-UFHBIeLN4x-tu1kJ",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "interaction_status": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "e741f3fc-90aa-4d69-a801-7069d6282825"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 142,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 142
+                }
+              ],
+              "prompt_token_count": 1401,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 1401
+                }
+              ],
+              "thoughts_token_count": null,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 1543,
+              "traffic_type": "ON_DEMAND"
+            },
+            "cache_creation_token_count": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "voice_activity": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "environment_id": null,
+            "invocation_id": "e-39006a2e-c001-470f-8c3a-99199f3c4caa",
+            "author": "harvest_agent_v1",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "e741f3fc-90aa-4d69-a801-7069d6282825"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "transfer_reason": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "harvest_agent_v1@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "4ccd0b30-441c-4371-aad0-7f587d96121d",
+            "timestamp": 1796362843.174123
+          }
+        ],
+        "last_update_time": 1796362843.174123
+      },
+      "user_id": "test_user_id",
+      "repetition_index": 0
+    }
+  ],
+  "multi_run_case_summaries": null,
+  "creation_timestamp": 1796362937.129173
+}

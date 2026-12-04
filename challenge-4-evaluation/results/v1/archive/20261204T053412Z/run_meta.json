@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "runs": [
+    {
+      "agent_model": "gemini-3.5-flash-lite",
+      "judge_model": "gemini-3.8-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": true,
+      "started_utc": "2026-12-04 05:31 UTC"
+    }
+  ]
+}

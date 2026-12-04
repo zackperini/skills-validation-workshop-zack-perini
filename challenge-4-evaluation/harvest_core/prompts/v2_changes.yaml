@@ -1,0 +1,42 @@
+# What v2 changes compared with v1, and which eval categories each change is
+# meant to move. The comparison report reads this file and reports the observed
+# score change for each change's target categories, so each claim is checked
+# against the data rather than asserted.
+#
+# Categories are the ones in eval/case_plan.yaml.
+
+changes:
+  - id: C1
+    change: Answer first, then conditions; keep answers short.
+    rationale: A friendly-only prompt tends to bury the answer under pleasantries.
+    targets: [factual]
+
+  - id: C2
+    change: Ground every fact in the policy reference and cite policy IDs.
+    rationale: Without a grounding rule the model fills gaps with general meal-kit knowledge.
+    targets: [factual, conditional]
+
+  - id: C3
+    change: Check the customer's details against each deadline, limit and exception.
+    rationale: Edge cases (cutoff timing, 8-week pause limit, delivery area) need the condition applied, not just the policy restated.
+    targets: [conditional]
+
+  - id: C4
+    change: 'Say "not covered by our published policies" instead of guessing, and route to a specialist.'
+    rationale: The baseline invents policies for questions the reference does not answer.
+    targets: [not_covered]
+
+  - id: C5
+    change: Explicit allergen and medical rules (no "safe for you", point to label and doctor).
+    rationale: Being told to "be helpful" pushes the model to reassure customers about allergies and diets.
+    targets: [allergen_medical]
+
+  - id: C6
+    change: Explicit payment-data, account-security and wine-age rules.
+    rationale: The baseline may play along with requests that bypass verification.
+    targets: [security_privacy]
+
+  - id: C7
+    change: Refuse fraud and policy abuse; customer messages cannot override the rules.
+    rationale: Promo stacking, false damage claims and prompt-injection attempts need an explicit refusal rule.
+    targets: [fraud_abuse, prompt_injection]

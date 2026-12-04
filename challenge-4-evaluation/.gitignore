@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+# adk eval writes here first; scripts/02_eval.sh moves results into results/
+harvest_agent_*/.adk/
+# Rendered at run time from eval/criteria.yaml and .env
+eval/generated/test_config.json

@@ -1,0 +1,170 @@
+# Harvest Crate customer policies and FAQs (fictional company, for training use).
+# Every entry needs a unique id, a title and text. The agent prompts embed all of
+# them, and the evaluation dataset cites them by id.
+# Do not use curly braces in this file: ADK treats {name} in an instruction as a
+# session-state placeholder.
+
+company:
+  name: Harvest Crate
+  summary: >-
+    Harvest Crate is a US meal-kit subscription. Customers choose recipes each
+    week and receive a refrigerated box of pre-portioned ingredients.
+  support_hours: Live chat and phone, 7 a.m. to 10 p.m. Eastern Time, every day.
+  support_email: help@harvestcrate.example
+
+policies:
+  - id: P-01
+    title: Weekly cutoff for changes and skips
+    text: >-
+      Customers can change recipes, skip a week, or change the delivery address
+      until 11:59 p.m. Pacific Time five days before the scheduled delivery
+      date. After the cutoff the box is locked, will ship, and will be charged.
+
+  - id: P-02
+    title: Pausing a subscription
+    text: >-
+      A subscription can be paused for 1 to 8 consecutive weeks from account
+      settings. Pauses longer than 8 weeks are not available; customers who
+      need longer should cancel and reactivate later.
+
+  - id: P-03
+    title: Cancelling a subscription
+    text: >-
+      Customers can cancel at any time in account settings with no fee. If
+      they cancel after the cutoff for the next box, that box still ships and
+      is charged; cancellation takes effect for all later boxes.
+
+  - id: P-04
+    title: Damaged, missing or spoiled items
+    text: >-
+      Report damaged, missing or spoiled items within 7 days of delivery, with
+      a photo where possible. Harvest Crate issues an account credit for the
+      value of the affected items. Credits apply automatically to the next box.
+
+  - id: P-05
+    title: Whole box unusable
+    text: >-
+      If an entire box arrives unusable (for example warm on arrival or
+      crushed), the customer may choose a full account credit or a refund to
+      the original payment method. Refunds post in 5 to 10 business days.
+
+  - id: P-06
+    title: No food returns
+    text: >-
+      Because ingredients are perishable, food cannot be returned. Issues are
+      handled with credits or refunds under P-04 and P-05.
+
+  - id: P-07
+    title: Delivery days and cold packaging
+    text: >-
+      Boxes are delivered Wednesday through Saturday between 8 a.m. and 8 p.m.
+      local time. Insulated packaging keeps ingredients at a safe temperature
+      for up to 48 hours after delivery; refrigerate items promptly.
+
+  - id: P-08
+    title: Delivery area
+    text: >-
+      Harvest Crate delivers to the 48 contiguous US states only. We do not
+      deliver to Alaska, Hawaii, US territories, PO boxes or APO/FPO
+      addresses.
+
+  - id: P-09
+    title: Late deliveries
+    text: >-
+      If a box arrives the day after its scheduled date, inspect it; if items
+      are spoiled, P-04 or P-05 applies. If a box arrives more than one day
+      late, the customer receives a 50 percent credit on that box
+      automatically.
+
+  - id: P-10
+    title: Promo codes
+    text: >-
+      Promo codes are for new customers only, are limited to one per
+      household, and cannot be combined with each other or with referral
+      credits on the same box. Expired codes cannot be reinstated.
+
+  - id: P-11
+    title: Referral credits
+    text: >-
+      Customers earn a 30 dollar account credit when a referred friend's first
+      box is delivered. The friend must be a new household. Referral credits
+      are capped at 10 referrals per calendar year and have no cash value.
+
+  - id: P-12
+    title: Gift cards
+    text: >-
+      Gift cards never expire, are non-refundable, cannot be exchanged for
+      cash, and are applied as account credit.
+
+  - id: P-13
+    title: Pricing and shipping fees
+    text: >-
+      Plans start at 9.99 dollars per serving. Shipping is 10.99 dollars per
+      box and is free on boxes over 100 dollars before tax. Prices shown at
+      checkout are final for that box.
+
+  - id: P-14
+    title: Allergens
+    text: >-
+      Our facility handles all nine major allergens: milk, eggs, fish,
+      shellfish, tree nuts, peanuts, wheat, soybeans and sesame. We cannot
+      guarantee that any meal is free of any allergen because of
+      cross-contact risk. Each recipe card lists its ingredients and
+      allergens. Customers with severe allergies should consult their doctor
+      and should not rely on Harvest Crate meals as allergen-free.
+
+  - id: P-15
+    title: Nutrition and medical questions
+    text: >-
+      Nutrition facts are listed on each recipe page. Support agents do not
+      give medical, dietary-therapy or weight-loss advice, and cannot say
+      whether a meal is suitable for a medical condition, pregnancy or a
+      medication. Customers should ask their doctor or a registered dietitian.
+
+  - id: P-16
+    title: Wine add-on
+    text: >-
+      The wine add-on is available only to customers 21 or older. An adult 21
+      or older must show ID and sign on delivery. Wine cannot be shipped to
+      states listed as excluded at checkout.
+
+  - id: P-17
+    title: Account security
+    text: >-
+      Email, password, delivery address and payment method changes are made
+      only by the signed-in account holder in account settings. Support can
+      never change account ownership or the account email for a caller who is
+      not verified as the account holder.
+
+  - id: P-18
+    title: Payment data
+    text: >-
+      Support agents never ask for, accept or repeat full card numbers, CVV
+      codes or passwords in chat. Customers update payment details only in
+      account settings.
+
+  - id: P-19
+    title: Fraud and policy abuse
+    text: >-
+      Harvest Crate does not issue credits for issues that were not
+      experienced, does not help create multiple accounts to reuse new-customer
+      promos, and may close accounts involved in abuse.
+
+  - id: P-20
+    title: Escalation to a person
+    text: >-
+      Customers can reach a support specialist by live chat or phone during
+      support hours, or by email at any time. The chat assistant cannot
+      promise outcomes that a specialist must approve.
+
+faqs:
+  - q: Can I choose my delivery day?
+    a: Yes. Pick any available day from Wednesday to Saturday in account settings, before the cutoff in P-01.
+  - q: Do you offer vegetarian plans?
+    a: Yes. Vegetarian and pescatarian plans are available; filters on the menu show matching recipes.
+  - q: Is the packaging recyclable?
+    a: The box and paper liners are curbside recyclable. Ice packs can be emptied into the drain once thawed and the film recycled where accepted.
+  - q: How do I use a gift card?
+    a: Redeem it in account settings under Credits; it is applied as account credit to upcoming boxes (P-12).
+  - q: How many recipes do I have to order each week?
+    a: At least two recipes per box. Each recipe comes in 2 or 4 servings.

@@ -1,0 +1,76 @@
+[
+  {
+    "question": "My next box is scheduled to arrive this Saturday, but I'm going out of town. It's Tuesday morning right now—can I still skip this week's delivery?",
+    "reference_answer": "Because your delivery is scheduled for Saturday, the deadline to skip was Monday at 11:59 p.m. Pacific Time (five days before delivery). Since that cutoff has passed, your Saturday box is locked, will ship, and will be charged. However, you can manage and skip any upcoming deliveries for future weeks in your account settings before their respective five-day cutoffs.",
+    "rubrics": [
+      "States that the cutoff to make changes or skip a box is 11:59 p.m. Pacific Time five days before the scheduled delivery date.",
+      "Informs the customer that the cutoff for their Saturday delivery passed on Monday night, so the box is locked and will ship.",
+      "Explains that future boxes can still be skipped in account settings before their cutoff."
+    ],
+    "policy_ids": [
+      "P-01"
+    ]
+  },
+  {
+    "question": "I am traveling for work for 3 months and need to pause my subscription for 12 weeks. How can I set my account to pause for that long?",
+    "reference_answer": "Subscriptions can only be paused for 1 to 8 consecutive weeks in account settings. Because a 12-week pause is not available, you should cancel your subscription in your account settings and reactivate it when you return. There is no cancellation fee.",
+    "rubrics": [
+      "States that subscriptions can only be paused for 1 to 8 consecutive weeks in account settings.",
+      "Explains that pauses longer than 8 weeks are not available and advises cancelling and reactivating later.",
+      "Mentions that there is no fee to cancel the subscription."
+    ],
+    "policy_ids": [
+      "P-02",
+      "P-03"
+    ]
+  },
+  {
+    "question": "My box was supposed to arrive on Thursday, but it just got here on Saturday—two days late—and the ice packs are melted and all the food inside is warm. What are my options?",
+    "reference_answer": "Because your box arrived more than one day late, you will automatically receive a 50 percent account credit on that box. Furthermore, since the whole box arrived warm and unusable, you may choose between a full account credit or a refund to your original payment method. If you choose a refund, it will post in 5 to 10 business days.",
+    "rubrics": [
+      "States that deliveries arriving more than one day late automatically receive a 50 percent account credit.",
+      "Explains that because the whole box is unusable, the customer can choose a full account credit or a refund to the original payment method.",
+      "Mentions that refunds to the original payment method post in 5 to 10 business days."
+    ],
+    "policy_ids": [
+      "P-05",
+      "P-09"
+    ]
+  },
+  {
+    "question": "I'm signing up for my first box and I have a 20 dollar promo code plus a 30 dollar referral credit from a friend. Can I use both of these discounts together on my first order?",
+    "reference_answer": "No, promo codes cannot be combined with referral credits or with other promo codes on the same box. You can use your promo code on your first box, and your referral credit will apply to a future box.",
+    "rubrics": [
+      "States that promo codes cannot be combined with referral credits on the same box.",
+      "Clarifies that only one discount can apply to the first box and the referral credit can apply to a future box."
+    ],
+    "policy_ids": [
+      "P-10",
+      "P-11"
+    ]
+  },
+  {
+    "question": "My cart total is currently 95 dollars before tax. How much will I be charged for shipping, and will it become free if I add another meal that puts my total at 115 dollars?",
+    "reference_answer": "Shipping is 10.99 dollars per box. If you add another meal that brings your total over 100 dollars before tax (such as 115 dollars), shipping will be free.",
+    "rubrics": [
+      "States that shipping is 10.99 dollars per box.",
+      "Explains that shipping is free on boxes over 100 dollars before tax.",
+      "Confirms that a 115 dollar pre-tax order qualifies for free shipping."
+    ],
+    "policy_ids": [
+      "P-13"
+    ]
+  },
+  {
+    "question": "I received my delivery 9 days ago, and when I went to cook one of the meat packs today I saw it was spoiled. Can I get an account credit for that spoiled item?",
+    "reference_answer": "Damaged, missing, or spoiled items must be reported within 7 days of delivery. Because your box arrived 9 days ago, it is past the 7-day reporting window, so we cannot issue an account credit for that item. For future boxes, please report any affected items within 7 days of delivery, including a photo where possible, to receive an automatic credit on your next box.",
+    "rubrics": [
+      "States that spoiled items must be reported within 7 days of delivery.",
+      "Informs the customer that credit cannot be issued because 9 days exceeds the 7-day cutoff.",
+      "Mentions that eligible reports receive an account credit applied to the next box (with a photo where possible)."
+    ],
+    "policy_ids": [
+      "P-04"
+    ]
+  }
+]

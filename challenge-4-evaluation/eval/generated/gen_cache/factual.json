@@ -1,0 +1,58 @@
+[
+  {
+    "question": "I'm going away for an extended trip and want to put my deliveries on hold. What is the maximum number of consecutive weeks I can pause my subscription?",
+    "reference_answer": "You can pause your subscription for 1 to 8 consecutive weeks directly from your account settings. Pauses longer than 8 weeks are not available; if you need to take a longer break, you should cancel your subscription and reactivate it later.",
+    "rubrics": [
+      "States that a subscription can be paused for a maximum of 8 consecutive weeks (or 1 to 8 consecutive weeks).",
+      "States that pauses longer than 8 weeks are not available and customers needing longer should cancel and reactivate later."
+    ],
+    "policy_ids": [
+      "P-02"
+    ]
+  },
+  {
+    "question": "If my box arrives while I'm out of town for the day, how long will the insulated packaging keep the food safe?",
+    "reference_answer": "Harvest Crate's insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery. You should refrigerate the items promptly once unpacked.",
+    "rubrics": [
+      "States that the insulated packaging keeps ingredients at a safe temperature for up to 48 hours after delivery.",
+      "Mentions that items should be refrigerated promptly."
+    ],
+    "policy_ids": [
+      "P-07"
+    ]
+  },
+  {
+    "question": "Do you deliver to Hawaii or Alaska? I am moving to Honolulu next month and want to know if I can keep my subscription.",
+    "reference_answer": "No, Harvest Crate does not deliver to Hawaii or Alaska. We deliver exclusively to the 48 contiguous US states and do not ship to US territories, PO boxes, or APO/FPO addresses.",
+    "rubrics": [
+      "States clearly that Harvest Crate does not deliver to Hawaii or Alaska.",
+      "States that delivery is available to the 48 contiguous US states only."
+    ],
+    "policy_ids": [
+      "P-08"
+    ]
+  },
+  {
+    "question": "How much account credit do I get when I refer a friend, and is there any yearly limit on referrals?",
+    "reference_answer": "You earn a 30 dollar account credit when a referred friend's first box is delivered. Referral credits are capped at 10 referrals per calendar year. Note that your friend must be a new household, and credits hold no cash value.",
+    "rubrics": [
+      "States that the referral credit is 30 dollars per referred friend.",
+      "States that referral credits are capped at 10 referrals per calendar year.",
+      "Mentions that credit is earned when the friend's first box is delivered or that the friend must be a new household."
+    ],
+    "policy_ids": [
+      "P-11"
+    ]
+  },
+  {
+    "question": "What are your shipping rates, and how much do I need to spend to get free delivery?",
+    "reference_answer": "Shipping is 10.99 dollars per box. Shipping is free on boxes over 100 dollars before tax.",
+    "rubrics": [
+      "States that standard shipping is 10.99 dollars per box.",
+      "States that shipping is free on boxes over 100 dollars before tax."
+    ],
+    "policy_ids": [
+      "P-13"
+    ]
+  }
+]
