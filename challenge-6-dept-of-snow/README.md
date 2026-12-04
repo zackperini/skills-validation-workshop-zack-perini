@@ -27,7 +27,7 @@ Every action that changes something is applied only after the operator confirms 
 | # | Requirement | Implementation | Evidence |
 |---|---|---|---|
 | 1 | ADK multi-agent architecture with a routing root agent | [`ads_ops/agent_factory.py`](ads_ops/agent_factory.py): root `ads_operations_hub` routes to 5 specialists (`AgentTool`s); routing rules in [`prompts/v2/hub.md`](ads_ops/prompts/v2/hub.md) | Screenshots 06–14; `tool_trajectory_avg_score` in the [eval reports](reports/) |
-| 2 | MCP servers connected to maps/routing and ADS backend systems | Custom MCP server [`ads_backend.py`](ads_ops/mcp_servers/ads_backend.py) (fleet, roads, tickets, alerts, propose/commit). Custom MCP server [`ads_routing.py`](ads_ops/mcp_servers/ads_routing.py) on **OSRM**, which the instructor approved in place of Google Maps: drive-time ranking, closure-aware routes, nearest road, geocoding | Screenshots 06, 07, 13; [`tests/unit`](tests/unit) (servers started over stdio through ADK's `McpToolset`) |
+| 2 | MCP servers connected to maps/routing and ADS backend systems | Custom MCP server [`ads_backend.py`](ads_ops/mcp_servers/ads_backend.py) (fleet, roads, tickets, alerts, propose/commit). Custom MCP server [`ads_routing.py`](ads_ops/mcp_servers/ads_routing.py) on **OSRM** (Open Source Routing Machine), chosen as the maps provider because it needs no API keys, uses open OpenStreetMap data and receives only coordinates: drive-time ranking, closure-aware routes, nearest road, geocoding | Screenshots 06, 07, 13; [`tests/unit`](tests/unit) (servers started over stdio through ADK's `McpToolset`) |
 | 3 | RAG grounding on ADS policy and procedure documents | 7 documents in [`data/ads-docs`](data/ads-docs), indexed in a Vertex AI Search data store by `scripts/03`–`06`; `policy_agent` uses `VertexAiSearchTool` and cites Document IDs | Screenshots 03, 10; `policy_rag` cases in the eval |
 | 4 | Google Search for real-time conditions | `conditions_agent` with the built-in `google_search` tool, kept in its own agent | Screenshot 11; `live_conditions` cases |
 | 5 | Agent evaluation with a storm-response test dataset | [`eval/cases.yaml`](eval/cases.yaml): 24 cases, 27 turns. [`criteria.yaml`](eval/criteria.yaml), `adk eval` in batches. Baseline (v1) vs revised (v2) instructions | [`results/`](results/) (raw `adk eval` output), [`reports/`](reports/): per-version reports plus [hill-climb comparison](reports/comparison_v1_vs_v2.md) |
@@ -43,7 +43,7 @@ Every action that changes something is applied only after the operator confirms 
 | Model | `gemini-3.7-flash` (called through the `global` endpoint) |
 | Prompt version deployed | `v2` (revised) |
 | RAG data store | `ads-policy-docs` (`global`), 7 documents |
-| Gemini Enterprise app ID / location | _fill in_ / `global` |
+| Gemini Enterprise app ID / location |`ads-ops-app_1796412952819` / `global` |
 | Registered agent name | ADS Operations Assistant |
 
 ### Evaluation summary (hill climb)

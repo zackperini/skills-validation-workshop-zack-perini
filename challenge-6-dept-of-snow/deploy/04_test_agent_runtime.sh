@@ -8,4 +8,4 @@ RESOURCE="$(head -n1 deploy/agent_runtime.txt 2>/dev/null || true)"
 "$PY" -m tools.query_deployed "$RESOURCE" "$@"
 REGION="$(cut -d/ -f4 <<<"$RESOURCE")"; ID="${RESOURCE##*/}"
 echo
-echo "Console playground: https://console.cloud.google.com/vertex-ai/agents/locations/${REGION}/agent-engines/${ID}/playground?project=${PROJECT_ID}"
+echo "Console: search 'Agent Runtime' (or 'Agent Engine') > region ${REGION} > open the agent with ID ${ID} > Playground tab."
