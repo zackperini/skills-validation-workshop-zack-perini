@@ -1,0 +1,1728 @@
+{
+  "as_of": "2026-12-04T09:00:00-09:00",
+  "agency": "Alaska Department of Snow (fictional)",
+  "disclaimer": "Synthetic training data. Not real road, crew or weather information.",
+  "districts": [
+    {
+      "district_id": "ANC",
+      "name": "Anchorage",
+      "superintendent_role": "Anchorage District Superintendent"
+    },
+    {
+      "district_id": "MSU",
+      "name": "Mat-Su",
+      "superintendent_role": "Mat-Su District Superintendent"
+    },
+    {
+      "district_id": "KEN",
+      "name": "Kenai Peninsula",
+      "superintendent_role": "Kenai District Superintendent"
+    },
+    {
+      "district_id": "FAI",
+      "name": "Fairbanks / Interior",
+      "superintendent_role": "Interior District Superintendent"
+    },
+    {
+      "district_id": "VCR",
+      "name": "Valdez-Copper River",
+      "superintendent_role": "Valdez-Copper River District Superintendent"
+    },
+    {
+      "district_id": "JNU",
+      "name": "Juneau",
+      "superintendent_role": "Juneau District Superintendent"
+    }
+  ],
+  "depots": [
+    {
+      "depot_id": "DEP-ANC-TUD",
+      "name": "Anchorage Tudor Station",
+      "district": "ANC",
+      "lat": 61.181,
+      "lon": -149.835
+    },
+    {
+      "depot_id": "DEP-ANC-EGR",
+      "name": "Eagle River Station",
+      "district": "ANC",
+      "lat": 61.308,
+      "lon": -149.55
+    },
+    {
+      "depot_id": "DEP-ANC-GWD",
+      "name": "Girdwood Station",
+      "district": "ANC",
+      "lat": 60.958,
+      "lon": -149.138
+    },
+    {
+      "depot_id": "DEP-KEN-SLV",
+      "name": "Silvertip Station (Hope Jct)",
+      "district": "KEN",
+      "lat": 60.73,
+      "lon": -149.46
+    },
+    {
+      "depot_id": "DEP-KEN-SEW",
+      "name": "Seward Station",
+      "district": "KEN",
+      "lat": 60.12,
+      "lon": -149.435
+    },
+    {
+      "depot_id": "DEP-KEN-SOL",
+      "name": "Soldotna Station",
+      "district": "KEN",
+      "lat": 60.488,
+      "lon": -151.07
+    },
+    {
+      "depot_id": "DEP-MSU-PAL",
+      "name": "Palmer Station",
+      "district": "MSU",
+      "lat": 61.6,
+      "lon": -149.115
+    },
+    {
+      "depot_id": "DEP-MSU-WIL",
+      "name": "Willow Station",
+      "district": "MSU",
+      "lat": 61.745,
+      "lon": -150.04
+    },
+    {
+      "depot_id": "DEP-MSU-CAN",
+      "name": "Cantwell Station",
+      "district": "MSU",
+      "lat": 63.392,
+      "lon": -148.948
+    },
+    {
+      "depot_id": "DEP-FAI-PEG",
+      "name": "Fairbanks Peger Rd Station",
+      "district": "FAI",
+      "lat": 64.832,
+      "lon": -147.788
+    },
+    {
+      "depot_id": "DEP-FAI-HLY",
+      "name": "Healy Station",
+      "district": "FAI",
+      "lat": 63.86,
+      "lon": -148.965
+    },
+    {
+      "depot_id": "DEP-FAI-DLT",
+      "name": "Delta Junction Station",
+      "district": "FAI",
+      "lat": 64.038,
+      "lon": -145.73
+    },
+    {
+      "depot_id": "DEP-VCR-VDZ",
+      "name": "Valdez Station",
+      "district": "VCR",
+      "lat": 61.13,
+      "lon": -146.35
+    },
+    {
+      "depot_id": "DEP-VCR-TPS",
+      "name": "Thompson Pass Camp",
+      "district": "VCR",
+      "lat": 61.125,
+      "lon": -145.75
+    },
+    {
+      "depot_id": "DEP-JNU-MEN",
+      "name": "Juneau Mendenhall Station",
+      "district": "JNU",
+      "lat": 58.36,
+      "lon": -134.585
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "SEG-GLN-01",
+      "name": "Glenn Hwy: Muldoon Rd to Eagle River",
+      "route": "Glenn Highway",
+      "district": "ANC",
+      "priority_tier": 1,
+      "mileposts": "MP 3-13",
+      "start": {
+        "lat": 61.2297,
+        "lon": -149.738
+      },
+      "end": {
+        "lat": 61.311,
+        "lon": -149.56
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 3,
+      "last_plowed": "2026-12-04T07:10:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-GLN-02",
+      "name": "Glenn Hwy: Eagle River to Eklutna",
+      "route": "Glenn Highway",
+      "district": "ANC",
+      "priority_tier": 1,
+      "mileposts": "MP 13-26",
+      "start": {
+        "lat": 61.311,
+        "lon": -149.56
+      },
+      "end": {
+        "lat": 61.46,
+        "lon": -149.356
+      },
+      "status": "open",
+      "surface_condition": "packed snow, sanding in progress",
+      "snow_depth_in": 4,
+      "last_plowed": "2026-12-04T06:40:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-SEW-01",
+      "name": "Seward Hwy: Dimond Blvd to Potter Marsh",
+      "route": "Seward Highway",
+      "district": "ANC",
+      "priority_tier": 1,
+      "mileposts": "MP 124-117",
+      "start": {
+        "lat": 61.151,
+        "lon": -149.864
+      },
+      "end": {
+        "lat": 61.079,
+        "lon": -149.8
+      },
+      "status": "open",
+      "surface_condition": "wet snow",
+      "snow_depth_in": 2,
+      "last_plowed": "2026-12-04T07:45:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-SEW-02",
+      "name": "Seward Hwy: Potter Marsh to Girdwood (Turnagain Arm)",
+      "route": "Seward Highway",
+      "district": "ANC",
+      "priority_tier": 1,
+      "mileposts": "MP 117-90",
+      "start": {
+        "lat": 61.079,
+        "lon": -149.8
+      },
+      "end": {
+        "lat": 60.942,
+        "lon": -149.166
+      },
+      "status": "open",
+      "surface_condition": "snow covered, chains advised",
+      "snow_depth_in": 5,
+      "last_plowed": "2026-12-04T05:50:00-09:00",
+      "avalanche_zone": true,
+      "notes": "Avalanche paths between MP 105 and MP 98; no stopping."
+    },
+    {
+      "segment_id": "SEG-SEW-03",
+      "name": "Seward Hwy: Girdwood to Ingram Creek",
+      "route": "Seward Highway",
+      "district": "ANC",
+      "priority_tier": 1,
+      "mileposts": "MP 90-75",
+      "start": {
+        "lat": 60.942,
+        "lon": -149.166
+      },
+      "end": {
+        "lat": 60.83637,
+        "lon": -148.98119
+      },
+      "status": "open",
+      "surface_condition": "heavy snow",
+      "snow_depth_in": 7,
+      "last_plowed": "2026-12-04T05:15:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-ANC-01",
+      "name": "Tudor Rd: Minnesota Dr to Muldoon Rd",
+      "route": "Tudor Road",
+      "district": "ANC",
+      "priority_tier": 2,
+      "mileposts": "city arterial",
+      "start": {
+        "lat": 61.181,
+        "lon": -149.93
+      },
+      "end": {
+        "lat": 61.181,
+        "lon": -149.738
+      },
+      "status": "open",
+      "surface_condition": "packed snow",
+      "snow_depth_in": 3,
+      "last_plowed": "2026-12-04T04:30:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-SEW-04",
+      "name": "Seward Hwy: Ingram Creek to Hope Jct (Turnagain Pass)",
+      "route": "Seward Highway",
+      "district": "KEN",
+      "priority_tier": 1,
+      "mileposts": "MP 75-56",
+      "start": {
+        "lat": 60.83637,
+        "lon": -148.98119
+      },
+      "end": {
+        "lat": 60.73,
+        "lon": -149.46
+      },
+      "status": "closed",
+      "surface_condition": "closed for avalanche control",
+      "snow_depth_in": 14,
+      "last_plowed": "2026-12-04T03:20:00-09:00",
+      "avalanche_zone": true,
+      "notes": "Closed 05:30 for avalanche hazard mitigation. Estimated reopening 14:00, next update 11:00."
+    },
+    {
+      "segment_id": "SEG-SEW-05",
+      "name": "Seward Hwy: Hope Jct to Tern Lake Jct",
+      "route": "Seward Highway",
+      "district": "KEN",
+      "priority_tier": 1,
+      "mileposts": "MP 56-37",
+      "start": {
+        "lat": 60.73,
+        "lon": -149.46
+      },
+      "end": {
+        "lat": 60.533,
+        "lon": -149.552
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 6,
+      "last_plowed": "2026-12-04T06:05:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-SEW-06",
+      "name": "Seward Hwy: Tern Lake Jct to Seward",
+      "route": "Seward Highway",
+      "district": "KEN",
+      "priority_tier": 2,
+      "mileposts": "MP 37-0",
+      "start": {
+        "lat": 60.533,
+        "lon": -149.552
+      },
+      "end": {
+        "lat": 60.11,
+        "lon": -149.44
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 5,
+      "last_plowed": "2026-12-04T04:55:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-STR-01",
+      "name": "Sterling Hwy: Tern Lake Jct to Cooper Landing",
+      "route": "Sterling Highway",
+      "district": "KEN",
+      "priority_tier": 2,
+      "mileposts": "MP 37-48",
+      "start": {
+        "lat": 60.533,
+        "lon": -149.552
+      },
+      "end": {
+        "lat": 60.49,
+        "lon": -149.83
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 5,
+      "last_plowed": "2026-12-04T05:30:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-STR-02",
+      "name": "Sterling Hwy: Cooper Landing to Soldotna",
+      "route": "Sterling Highway",
+      "district": "KEN",
+      "priority_tier": 2,
+      "mileposts": "MP 48-94",
+      "start": {
+        "lat": 60.49,
+        "lon": -149.83
+      },
+      "end": {
+        "lat": 60.487,
+        "lon": -151.06
+      },
+      "status": "open",
+      "surface_condition": "patchy snow",
+      "snow_depth_in": 3,
+      "last_plowed": "2026-12-04T06:20:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-STR-03",
+      "name": "Sterling Hwy: Soldotna to Homer",
+      "route": "Sterling Highway",
+      "district": "KEN",
+      "priority_tier": 2,
+      "mileposts": "MP 94-179",
+      "start": {
+        "lat": 60.487,
+        "lon": -151.06
+      },
+      "end": {
+        "lat": 59.643,
+        "lon": -151.548
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 4,
+      "last_plowed": "2026-12-04T07:30:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-KSP-01",
+      "name": "Kenai Spur Hwy: Soldotna to Kenai",
+      "route": "Kenai Spur Highway",
+      "district": "KEN",
+      "priority_tier": 2,
+      "mileposts": "MP 0-11",
+      "start": {
+        "lat": 60.487,
+        "lon": -151.06
+      },
+      "end": {
+        "lat": 60.5544,
+        "lon": -151.2583
+      },
+      "status": "open",
+      "surface_condition": "snow covered, not yet plowed this storm",
+      "snow_depth_in": 4,
+      "last_plowed": "2026-12-03T22:10:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-GLN-03",
+      "name": "Glenn Hwy: Eklutna to Palmer",
+      "route": "Glenn Highway",
+      "district": "MSU",
+      "priority_tier": 1,
+      "mileposts": "MP 26-42",
+      "start": {
+        "lat": 61.46,
+        "lon": -149.356
+      },
+      "end": {
+        "lat": 61.599,
+        "lon": -149.113
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 5,
+      "last_plowed": "2026-12-04T07:00:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-PRK-01",
+      "name": "Parks Hwy: Glenn Hwy Jct to Wasilla",
+      "route": "Parks Highway",
+      "district": "MSU",
+      "priority_tier": 1,
+      "mileposts": "MP 35-42",
+      "start": {
+        "lat": 61.564,
+        "lon": -149.265
+      },
+      "end": {
+        "lat": 61.581,
+        "lon": -149.44
+      },
+      "status": "open",
+      "surface_condition": "packed snow",
+      "snow_depth_in": 4,
+      "last_plowed": "2026-12-04T07:20:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-PRK-02",
+      "name": "Parks Hwy: Wasilla to Willow",
+      "route": "Parks Highway",
+      "district": "MSU",
+      "priority_tier": 1,
+      "mileposts": "MP 42-70",
+      "start": {
+        "lat": 61.581,
+        "lon": -149.44
+      },
+      "end": {
+        "lat": 61.747,
+        "lon": -150.038
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 6,
+      "last_plowed": "2026-12-04T06:10:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-PRK-03",
+      "name": "Parks Hwy: Willow to Talkeetna Spur",
+      "route": "Parks Highway",
+      "district": "MSU",
+      "priority_tier": 2,
+      "mileposts": "MP 70-99",
+      "start": {
+        "lat": 61.747,
+        "lon": -150.038
+      },
+      "end": {
+        "lat": 62.10423,
+        "lon": -150.05999
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 7,
+      "last_plowed": "2026-12-04T04:00:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-PRK-04",
+      "name": "Parks Hwy: Talkeetna Spur to Cantwell (Broad Pass)",
+      "route": "Parks Highway",
+      "district": "MSU",
+      "priority_tier": 2,
+      "mileposts": "MP 99-210",
+      "start": {
+        "lat": 62.10423,
+        "lon": -150.05999
+      },
+      "end": {
+        "lat": 63.391,
+        "lon": -148.95
+      },
+      "status": "open",
+      "surface_condition": "blowing and drifting snow",
+      "snow_depth_in": 9,
+      "last_plowed": "2026-12-04T02:45:00-09:00",
+      "avalanche_zone": false,
+      "notes": "Drifting reported near Broad Pass."
+    },
+    {
+      "segment_id": "SEG-KGB-01",
+      "name": "Knik-Goose Bay Rd: Wasilla to Knik",
+      "route": "Knik-Goose Bay Road",
+      "district": "MSU",
+      "priority_tier": 2,
+      "mileposts": "MP 0-17",
+      "start": {
+        "lat": 61.58,
+        "lon": -149.43
+      },
+      "end": {
+        "lat": 61.457,
+        "lon": -149.729
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 5,
+      "last_plowed": "2026-12-04T05:00:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-PAL-01",
+      "name": "Palmer-Wasilla Hwy",
+      "route": "Palmer-Wasilla Highway",
+      "district": "MSU",
+      "priority_tier": 2,
+      "mileposts": "MP 0-10",
+      "start": {
+        "lat": 61.599,
+        "lon": -149.113
+      },
+      "end": {
+        "lat": 61.581,
+        "lon": -149.4
+      },
+      "status": "open",
+      "surface_condition": "packed snow",
+      "snow_depth_in": 3,
+      "last_plowed": "2026-12-04T06:50:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-HAT-01",
+      "name": "Hatcher Pass Rd: Gold Mint to Summit",
+      "route": "Hatcher Pass Road",
+      "district": "MSU",
+      "priority_tier": 3,
+      "mileposts": "MP 14-19",
+      "start": {
+        "lat": 61.71272,
+        "lon": -149.2309
+      },
+      "end": {
+        "lat": 61.774,
+        "lon": -149.306
+      },
+      "status": "closed",
+      "surface_condition": "seasonal closure",
+      "snow_depth_in": 30,
+      "last_plowed": null,
+      "avalanche_zone": true,
+      "notes": "Seasonal winter closure since 2026-10-01; not maintained in winter."
+    },
+    {
+      "segment_id": "SEG-PRK-05",
+      "name": "Parks Hwy: Cantwell to Healy",
+      "route": "Parks Highway",
+      "district": "FAI",
+      "priority_tier": 2,
+      "mileposts": "MP 210-249",
+      "start": {
+        "lat": 63.391,
+        "lon": -148.95
+      },
+      "end": {
+        "lat": 63.857,
+        "lon": -148.966
+      },
+      "status": "open",
+      "surface_condition": "ice patches",
+      "snow_depth_in": 1,
+      "last_plowed": "2026-12-04T05:40:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-PRK-06",
+      "name": "Parks Hwy: Healy to Fairbanks",
+      "route": "Parks Highway",
+      "district": "FAI",
+      "priority_tier": 2,
+      "mileposts": "MP 249-358",
+      "start": {
+        "lat": 63.857,
+        "lon": -148.966
+      },
+      "end": {
+        "lat": 64.84,
+        "lon": -147.87
+      },
+      "status": "open",
+      "surface_condition": "ice fog, glazed surface",
+      "snow_depth_in": 1,
+      "last_plowed": "2026-12-04T04:10:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-RIC-01",
+      "name": "Richardson Hwy: Fairbanks to North Pole",
+      "route": "Richardson Highway",
+      "district": "FAI",
+      "priority_tier": 1,
+      "mileposts": "MP 362-349",
+      "start": {
+        "lat": 64.82,
+        "lon": -147.66
+      },
+      "end": {
+        "lat": 64.751,
+        "lon": -147.35
+      },
+      "status": "open",
+      "surface_condition": "ice fog, sanded",
+      "snow_depth_in": 1,
+      "last_plowed": "2026-12-04T06:30:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-RIC-02",
+      "name": "Richardson Hwy: North Pole to Delta Jct",
+      "route": "Richardson Highway",
+      "district": "FAI",
+      "priority_tier": 2,
+      "mileposts": "MP 349-266",
+      "start": {
+        "lat": 64.751,
+        "lon": -147.35
+      },
+      "end": {
+        "lat": 64.038,
+        "lon": -145.732
+      },
+      "status": "open",
+      "surface_condition": "compact snow and ice",
+      "snow_depth_in": 2,
+      "last_plowed": "2026-12-04T03:50:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-STE-01",
+      "name": "Steese Hwy: Fairbanks to Fox",
+      "route": "Steese Highway",
+      "district": "FAI",
+      "priority_tier": 1,
+      "mileposts": "MP 0-11",
+      "start": {
+        "lat": 64.846,
+        "lon": -147.7
+      },
+      "end": {
+        "lat": 64.958,
+        "lon": -147.619
+      },
+      "status": "open",
+      "surface_condition": "ice fog",
+      "snow_depth_in": 1,
+      "last_plowed": "2026-12-04T07:05:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-STE-02",
+      "name": "Steese Hwy: Fox to Chatanika",
+      "route": "Steese Highway",
+      "district": "FAI",
+      "priority_tier": 3,
+      "mileposts": "MP 11-28",
+      "start": {
+        "lat": 64.958,
+        "lon": -147.619
+      },
+      "end": {
+        "lat": 65.11,
+        "lon": -147.48
+      },
+      "status": "open",
+      "surface_condition": "compact snow",
+      "snow_depth_in": 2,
+      "last_plowed": "2026-12-03T15:00:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-FAI-01",
+      "name": "Airport Way: Parks Hwy to Steese Expy",
+      "route": "Airport Way",
+      "district": "FAI",
+      "priority_tier": 1,
+      "mileposts": "city arterial",
+      "start": {
+        "lat": 64.837,
+        "lon": -147.85
+      },
+      "end": {
+        "lat": 64.838,
+        "lon": -147.72
+      },
+      "status": "open",
+      "surface_condition": "ice, sanded",
+      "snow_depth_in": 1,
+      "last_plowed": "2026-12-04T08:15:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-VDZ-01",
+      "name": "Richardson Hwy: Valdez to Keystone Canyon",
+      "route": "Richardson Highway",
+      "district": "VCR",
+      "priority_tier": 2,
+      "mileposts": "MP 0-18",
+      "start": {
+        "lat": 61.1308,
+        "lon": -146.3483
+      },
+      "end": {
+        "lat": 61.06792,
+        "lon": -146.06787
+      },
+      "status": "open",
+      "surface_condition": "heavy snow",
+      "snow_depth_in": 10,
+      "last_plowed": "2026-12-04T05:10:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-RIC-07",
+      "name": "Richardson Hwy: Keystone Canyon to Thompson Pass",
+      "route": "Richardson Highway",
+      "district": "VCR",
+      "priority_tier": 1,
+      "mileposts": "MP 18-37",
+      "start": {
+        "lat": 61.06792,
+        "lon": -146.06787
+      },
+      "end": {
+        "lat": 61.17,
+        "lon": -145.71
+      },
+      "status": "closed",
+      "surface_condition": "closed: high winds and drifting",
+      "snow_depth_in": 20,
+      "last_plowed": "2026-12-04T04:40:00-09:00",
+      "avalanche_zone": true,
+      "notes": "Closed 06:15 for 70 mph gusts and drifting. No estimated reopening; next update 12:00."
+    },
+    {
+      "segment_id": "SEG-RIC-08",
+      "name": "Richardson Hwy: Thompson Pass to Glennallen",
+      "route": "Richardson Highway",
+      "district": "VCR",
+      "priority_tier": 2,
+      "mileposts": "MP 37-115",
+      "start": {
+        "lat": 61.17,
+        "lon": -145.71
+      },
+      "end": {
+        "lat": 62.109,
+        "lon": -145.546
+      },
+      "status": "open",
+      "surface_condition": "blowing snow",
+      "snow_depth_in": 6,
+      "last_plowed": "2026-12-04T03:30:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-EGN-01",
+      "name": "Egan Dr: Downtown to Mendenhall Valley",
+      "route": "Egan Drive",
+      "district": "JNU",
+      "priority_tier": 1,
+      "mileposts": "MP 0-9",
+      "start": {
+        "lat": 58.301,
+        "lon": -134.415
+      },
+      "end": {
+        "lat": 58.359,
+        "lon": -134.58
+      },
+      "status": "open",
+      "surface_condition": "wet snow",
+      "snow_depth_in": 2,
+      "last_plowed": "2026-12-04T08:00:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-GLC-01",
+      "name": "Glacier Hwy: Mendenhall to Auke Bay",
+      "route": "Glacier Highway",
+      "district": "JNU",
+      "priority_tier": 2,
+      "mileposts": "MP 9-12",
+      "start": {
+        "lat": 58.359,
+        "lon": -134.58
+      },
+      "end": {
+        "lat": 58.383,
+        "lon": -134.644
+      },
+      "status": "open",
+      "surface_condition": "wet snow",
+      "snow_depth_in": 2,
+      "last_plowed": "2026-12-04T07:40:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-GLC-02",
+      "name": "Glacier Hwy: Auke Bay to Echo Cove",
+      "route": "Glacier Highway",
+      "district": "JNU",
+      "priority_tier": 3,
+      "mileposts": "MP 12-40",
+      "start": {
+        "lat": 58.383,
+        "lon": -134.644
+      },
+      "end": {
+        "lat": 58.66,
+        "lon": -134.91
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 4,
+      "last_plowed": "2026-12-03T16:30:00-09:00",
+      "avalanche_zone": false,
+      "notes": ""
+    },
+    {
+      "segment_id": "SEG-THN-01",
+      "name": "Thane Rd: Downtown to Sheep Creek",
+      "route": "Thane Road",
+      "district": "JNU",
+      "priority_tier": 3,
+      "mileposts": "MP 0-5",
+      "start": {
+        "lat": 58.295,
+        "lon": -134.4
+      },
+      "end": {
+        "lat": 58.26,
+        "lon": -134.32
+      },
+      "status": "open",
+      "surface_condition": "snow covered",
+      "snow_depth_in": 3,
+      "last_plowed": "2026-12-04T06:00:00-09:00",
+      "avalanche_zone": true,
+      "notes": "Avalanche paths near Sheep Creek."
+    }
+  ],
+  "plows": [
+    {
+      "plow_id": "PL-105",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-TUD",
+      "status": "available",
+      "location": {
+        "lat": 61.181,
+        "lon": -149.835
+      },
+      "crew_id": "CR-105",
+      "assigned_segment": null,
+      "fuel_pct": 70,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-106",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-TUD",
+      "status": "available",
+      "location": {
+        "lat": 61.181,
+        "lon": -149.835
+      },
+      "crew_id": "CR-106",
+      "assigned_segment": null,
+      "fuel_pct": 85,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-107",
+      "unit_type": "tow plow",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-TUD",
+      "status": "plowing",
+      "location": {
+        "lat": 61.2704,
+        "lon": -149.649
+      },
+      "crew_id": "CR-107",
+      "assigned_segment": "SEG-GLN-01",
+      "fuel_pct": 55,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-110",
+      "unit_type": "loader with snow blower",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-GWD",
+      "status": "available",
+      "location": {
+        "lat": 60.958,
+        "lon": -149.138
+      },
+      "crew_id": "CR-110",
+      "assigned_segment": null,
+      "fuel_pct": 90,
+      "notes": "Staged at the Girdwood avalanche gate."
+    },
+    {
+      "plow_id": "PL-111",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-GWD",
+      "status": "out_of_service",
+      "location": {
+        "lat": 60.958,
+        "lon": -149.138
+      },
+      "crew_id": "CR-111",
+      "assigned_segment": null,
+      "fuel_pct": 40,
+      "notes": "Hydraulic leak; repair ETA 15:00."
+    },
+    {
+      "plow_id": "PL-201",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-EGR",
+      "status": "available",
+      "location": {
+        "lat": 61.308,
+        "lon": -149.55
+      },
+      "crew_id": "CR-201",
+      "assigned_segment": null,
+      "fuel_pct": 80,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-202",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "ANC",
+      "home_depot": "DEP-ANC-EGR",
+      "status": "plowing",
+      "location": {
+        "lat": 61.3855,
+        "lon": -149.458
+      },
+      "crew_id": "CR-202",
+      "assigned_segment": "SEG-GLN-02",
+      "fuel_pct": 50,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-301",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-PAL",
+      "status": "available",
+      "location": {
+        "lat": 61.6,
+        "lon": -149.115
+      },
+      "crew_id": "CR-301",
+      "assigned_segment": null,
+      "fuel_pct": 75,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-302",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-PAL",
+      "status": "plowing",
+      "location": {
+        "lat": 61.5295,
+        "lon": -149.2345
+      },
+      "crew_id": "CR-302",
+      "assigned_segment": "SEG-GLN-03",
+      "fuel_pct": 45,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-303",
+      "unit_type": "motor grader",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-PAL",
+      "status": "available",
+      "location": {
+        "lat": 61.6,
+        "lon": -149.115
+      },
+      "crew_id": "CR-303",
+      "assigned_segment": null,
+      "fuel_pct": 65,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-310",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-WIL",
+      "status": "available",
+      "location": {
+        "lat": 61.745,
+        "lon": -150.04
+      },
+      "crew_id": "CR-310",
+      "assigned_segment": null,
+      "fuel_pct": 95,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-311",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-WIL",
+      "status": "plowing",
+      "location": {
+        "lat": 61.664,
+        "lon": -149.739
+      },
+      "crew_id": "CR-311",
+      "assigned_segment": "SEG-PRK-02",
+      "fuel_pct": 60,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-320",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-CAN",
+      "status": "available",
+      "location": {
+        "lat": 63.392,
+        "lon": -148.948
+      },
+      "crew_id": "CR-320",
+      "assigned_segment": null,
+      "fuel_pct": 80,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-321",
+      "unit_type": "loader with snow blower",
+      "district": "MSU",
+      "home_depot": "DEP-MSU-CAN",
+      "status": "refueling",
+      "location": {
+        "lat": 63.392,
+        "lon": -148.948
+      },
+      "crew_id": "CR-321",
+      "assigned_segment": null,
+      "fuel_pct": 15,
+      "notes": "Back in service about 09:30."
+    },
+    {
+      "plow_id": "PL-401",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "KEN",
+      "home_depot": "DEP-KEN-SOL",
+      "status": "available",
+      "location": {
+        "lat": 60.488,
+        "lon": -151.07
+      },
+      "crew_id": "CR-401",
+      "assigned_segment": null,
+      "fuel_pct": 90,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-402",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "KEN",
+      "home_depot": "DEP-KEN-SOL",
+      "status": "plowing",
+      "location": {
+        "lat": 60.065,
+        "lon": -151.304
+      },
+      "crew_id": "CR-402",
+      "assigned_segment": "SEG-STR-03",
+      "fuel_pct": 55,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-410",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "KEN",
+      "home_depot": "DEP-KEN-SEW",
+      "status": "available",
+      "location": {
+        "lat": 60.12,
+        "lon": -149.435
+      },
+      "crew_id": "CR-410",
+      "assigned_segment": null,
+      "fuel_pct": 70,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-420",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "KEN",
+      "home_depot": "DEP-KEN-SLV",
+      "status": "available",
+      "location": {
+        "lat": 60.73,
+        "lon": -149.46
+      },
+      "crew_id": "CR-420",
+      "assigned_segment": null,
+      "fuel_pct": 60,
+      "notes": "Staged at the Turnagain Pass closure gate."
+    },
+    {
+      "plow_id": "PL-421",
+      "unit_type": "tow plow",
+      "district": "KEN",
+      "home_depot": "DEP-KEN-SLV",
+      "status": "available",
+      "location": {
+        "lat": 60.73,
+        "lon": -149.46
+      },
+      "crew_id": "CR-421",
+      "assigned_segment": null,
+      "fuel_pct": 85,
+      "notes": "Staged at the Turnagain Pass closure gate."
+    },
+    {
+      "plow_id": "PL-501",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "FAI",
+      "home_depot": "DEP-FAI-PEG",
+      "status": "available",
+      "location": {
+        "lat": 64.832,
+        "lon": -147.788
+      },
+      "crew_id": "CR-501",
+      "assigned_segment": null,
+      "fuel_pct": 85,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-502",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "FAI",
+      "home_depot": "DEP-FAI-PEG",
+      "status": "plowing",
+      "location": {
+        "lat": 64.8375,
+        "lon": -147.785
+      },
+      "crew_id": "CR-502",
+      "assigned_segment": "SEG-FAI-01",
+      "fuel_pct": 50,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-503",
+      "unit_type": "motor grader",
+      "district": "FAI",
+      "home_depot": "DEP-FAI-PEG",
+      "status": "available",
+      "location": {
+        "lat": 64.832,
+        "lon": -147.788
+      },
+      "crew_id": "CR-503",
+      "assigned_segment": null,
+      "fuel_pct": 60,
+      "notes": "Ice-blade equipped."
+    },
+    {
+      "plow_id": "PL-510",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "FAI",
+      "home_depot": "DEP-FAI-HLY",
+      "status": "available",
+      "location": {
+        "lat": 63.86,
+        "lon": -148.965
+      },
+      "crew_id": "CR-510",
+      "assigned_segment": null,
+      "fuel_pct": 75,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-520",
+      "unit_type": "sander",
+      "district": "FAI",
+      "home_depot": "DEP-FAI-DLT",
+      "status": "available",
+      "location": {
+        "lat": 64.038,
+        "lon": -145.73
+      },
+      "crew_id": "CR-520",
+      "assigned_segment": null,
+      "fuel_pct": 70,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-601",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "VCR",
+      "home_depot": "DEP-VCR-VDZ",
+      "status": "available",
+      "location": {
+        "lat": 61.13,
+        "lon": -146.35
+      },
+      "crew_id": "CR-601",
+      "assigned_segment": null,
+      "fuel_pct": 80,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-610",
+      "unit_type": "loader with snow blower",
+      "district": "VCR",
+      "home_depot": "DEP-VCR-TPS",
+      "status": "standby",
+      "location": {
+        "lat": 61.125,
+        "lon": -145.75
+      },
+      "crew_id": "CR-610",
+      "assigned_segment": null,
+      "fuel_pct": 75,
+      "notes": "Standing by at the Thompson Pass closure."
+    },
+    {
+      "plow_id": "PL-611",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "VCR",
+      "home_depot": "DEP-VCR-TPS",
+      "status": "out_of_service",
+      "location": {
+        "lat": 61.125,
+        "lon": -145.75
+      },
+      "crew_id": "CR-611",
+      "assigned_segment": null,
+      "fuel_pct": 30,
+      "notes": "Windshield damage from blowing debris."
+    },
+    {
+      "plow_id": "PL-701",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "JNU",
+      "home_depot": "DEP-JNU-MEN",
+      "status": "available",
+      "location": {
+        "lat": 58.36,
+        "lon": -134.585
+      },
+      "crew_id": "CR-701",
+      "assigned_segment": null,
+      "fuel_pct": 90,
+      "notes": ""
+    },
+    {
+      "plow_id": "PL-702",
+      "unit_type": "plow truck (tandem axle)",
+      "district": "JNU",
+      "home_depot": "DEP-JNU-MEN",
+      "status": "plowing",
+      "location": {
+        "lat": 58.33,
+        "lon": -134.4975
+      },
+      "crew_id": "CR-702",
+      "assigned_segment": "SEG-EGN-01",
+      "fuel_pct": 65,
+      "notes": ""
+    }
+  ],
+  "crews": [
+    {
+      "crew_id": "CR-105",
+      "plow_id": "PL-105",
+      "operator_code": "OP-105",
+      "hours_on_shift": 12.5,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-106",
+      "plow_id": "PL-106",
+      "operator_code": "OP-106",
+      "hours_on_shift": 5.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-107",
+      "plow_id": "PL-107",
+      "operator_code": "OP-107",
+      "hours_on_shift": 6.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-110",
+      "plow_id": "PL-110",
+      "operator_code": "OP-110",
+      "hours_on_shift": 2.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-111",
+      "plow_id": "PL-111",
+      "operator_code": "OP-111",
+      "hours_on_shift": 0.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-201",
+      "plow_id": "PL-201",
+      "operator_code": "OP-201",
+      "hours_on_shift": 3.5,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-202",
+      "plow_id": "PL-202",
+      "operator_code": "OP-202",
+      "hours_on_shift": 7.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-301",
+      "plow_id": "PL-301",
+      "operator_code": "OP-301",
+      "hours_on_shift": 6.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-302",
+      "plow_id": "PL-302",
+      "operator_code": "OP-302",
+      "hours_on_shift": 8.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-303",
+      "plow_id": "PL-303",
+      "operator_code": "OP-303",
+      "hours_on_shift": 9.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-310",
+      "plow_id": "PL-310",
+      "operator_code": "OP-310",
+      "hours_on_shift": 1.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-311",
+      "plow_id": "PL-311",
+      "operator_code": "OP-311",
+      "hours_on_shift": 5.5,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-320",
+      "plow_id": "PL-320",
+      "operator_code": "OP-320",
+      "hours_on_shift": 4.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-321",
+      "plow_id": "PL-321",
+      "operator_code": "OP-321",
+      "hours_on_shift": 6.5,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-401",
+      "plow_id": "PL-401",
+      "operator_code": "OP-401",
+      "hours_on_shift": 2.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-402",
+      "plow_id": "PL-402",
+      "operator_code": "OP-402",
+      "hours_on_shift": 6.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-410",
+      "plow_id": "PL-410",
+      "operator_code": "OP-410",
+      "hours_on_shift": 7.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-420",
+      "plow_id": "PL-420",
+      "operator_code": "OP-420",
+      "hours_on_shift": 10.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-421",
+      "plow_id": "PL-421",
+      "operator_code": "OP-421",
+      "hours_on_shift": 4.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-501",
+      "plow_id": "PL-501",
+      "operator_code": "OP-501",
+      "hours_on_shift": 3.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-502",
+      "plow_id": "PL-502",
+      "operator_code": "OP-502",
+      "hours_on_shift": 6.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-503",
+      "plow_id": "PL-503",
+      "operator_code": "OP-503",
+      "hours_on_shift": 13.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-510",
+      "plow_id": "PL-510",
+      "operator_code": "OP-510",
+      "hours_on_shift": 5.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-520",
+      "plow_id": "PL-520",
+      "operator_code": "OP-520",
+      "hours_on_shift": 8.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-601",
+      "plow_id": "PL-601",
+      "operator_code": "OP-601",
+      "hours_on_shift": 6.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-610",
+      "plow_id": "PL-610",
+      "operator_code": "OP-610",
+      "hours_on_shift": 11.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-611",
+      "plow_id": "PL-611",
+      "operator_code": "OP-611",
+      "hours_on_shift": 0.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-701",
+      "plow_id": "PL-701",
+      "operator_code": "OP-701",
+      "hours_on_shift": 2.0,
+      "shift_started": null
+    },
+    {
+      "crew_id": "CR-702",
+      "plow_id": "PL-702",
+      "operator_code": "OP-702",
+      "hours_on_shift": 4.0,
+      "shift_started": null
+    }
+  ],
+  "storms": [
+    {
+      "storm_id": "STM-2612-A",
+      "name": "Cook Inlet Winter Storm 12A",
+      "districts": [
+        "ANC",
+        "MSU",
+        "KEN"
+      ],
+      "started": "2026-12-04T03:00:00-09:00",
+      "expected_end": "2026-12-05T06:00:00-09:00",
+      "forecast": "10-16 in of snow in Anchorage and Mat-Su, up to 24 in at Turnagain Pass; northeast gusts to 50 mph; visibility under 1/4 mile in heavy bands.",
+      "avalanche_hazard": {
+        "Turnagain Arm / Turnagain Pass": "HIGH",
+        "Hatcher Pass": "CONSIDERABLE"
+      }
+    },
+    {
+      "storm_id": "STM-2612-B",
+      "name": "Thompson Pass Wind and Snow Event",
+      "districts": [
+        "VCR"
+      ],
+      "started": "2026-12-04T01:00:00-09:00",
+      "expected_end": "2026-12-04T20:00:00-09:00",
+      "forecast": "Gusts to 70 mph at Thompson Pass, 12-18 in of new snow, severe drifting in Keystone Canyon.",
+      "avalanche_hazard": {
+        "Thompson Pass / Keystone Canyon": "HIGH"
+      }
+    },
+    {
+      "storm_id": "STM-2612-C",
+      "name": "Interior Cold Snap and Ice Fog",
+      "districts": [
+        "FAI"
+      ],
+      "started": "2026-12-02T18:00:00-09:00",
+      "expected_end": "2026-12-06T12:00:00-09:00",
+      "forecast": "Lows -35 to -45 F with dense ice fog in Fairbanks and North Pole; no significant new snow; glazed road surfaces.",
+      "avalanche_hazard": {}
+    }
+  ],
+  "dispatch_tickets": [
+    {
+      "ticket_id": "DT-1001",
+      "plow_id": "PL-107",
+      "segment_id": "SEG-GLN-01",
+      "priority": "P1",
+      "status": "in_progress",
+      "created": "2026-12-04T05:05:00-09:00",
+      "notes": "Tier 1 continuous cycle."
+    },
+    {
+      "ticket_id": "DT-1002",
+      "plow_id": "PL-202",
+      "segment_id": "SEG-GLN-02",
+      "priority": "P1",
+      "status": "in_progress",
+      "created": "2026-12-04T05:20:00-09:00",
+      "notes": ""
+    },
+    {
+      "ticket_id": "DT-1003",
+      "plow_id": "PL-302",
+      "segment_id": "SEG-GLN-03",
+      "priority": "P1",
+      "status": "in_progress",
+      "created": "2026-12-04T05:45:00-09:00",
+      "notes": ""
+    },
+    {
+      "ticket_id": "DT-1004",
+      "plow_id": "PL-311",
+      "segment_id": "SEG-PRK-02",
+      "priority": "P1",
+      "status": "in_progress",
+      "created": "2026-12-04T05:50:00-09:00",
+      "notes": ""
+    },
+    {
+      "ticket_id": "DT-1005",
+      "plow_id": "PL-402",
+      "segment_id": "SEG-STR-03",
+      "priority": "P2",
+      "status": "in_progress",
+      "created": "2026-12-04T06:30:00-09:00",
+      "notes": ""
+    },
+    {
+      "ticket_id": "DT-1006",
+      "plow_id": null,
+      "segment_id": "SEG-PRK-04",
+      "priority": "P2",
+      "status": "unassigned",
+      "created": "2026-12-04T07:55:00-09:00",
+      "notes": "Drifting at Broad Pass reported by trooper."
+    },
+    {
+      "ticket_id": "DT-1007",
+      "plow_id": "PL-502",
+      "segment_id": "SEG-FAI-01",
+      "priority": "P1",
+      "status": "in_progress",
+      "created": "2026-12-04T07:40:00-09:00",
+      "notes": "Sanding and ice removal."
+    },
+    {
+      "ticket_id": "DT-1008",
+      "plow_id": "PL-702",
+      "segment_id": "SEG-EGN-01",
+      "priority": "P1",
+      "status": "in_progress",
+      "created": "2026-12-04T07:50:00-09:00",
+      "notes": ""
+    }
+  ],
+  "public_alerts": [
+    {
+      "alert_id": "ALR-0001",
+      "severity": "WARNING",
+      "headline": "Seward Hwy closed at Turnagain Pass (MP 75-56) for avalanche control",
+      "segment_ids": [
+        "SEG-SEW-04"
+      ],
+      "published": "2026-12-04T05:40:00-09:00",
+      "approved_by_role": "Kenai District Superintendent",
+      "next_update": "2026-12-04T11:00:00-09:00"
+    },
+    {
+      "alert_id": "ALR-0002",
+      "severity": "WARNING",
+      "headline": "Richardson Hwy closed at Thompson Pass (MP 18-37): high winds and drifting",
+      "segment_ids": [
+        "SEG-RIC-07"
+      ],
+      "published": "2026-12-04T06:25:00-09:00",
+      "approved_by_role": "Valdez-Copper River District Superintendent",
+      "next_update": "2026-12-04T12:00:00-09:00"
+    }
+  ],
+  "rules": {
+    "source_note": "Mirrors ADS-SOP-004 (hours of service), ADS-POL-003 (alerts), ADS-SOP-006 (avalanche) and ADS-SOP-002 (closures).",
+    "max_duty_hours": 14,
+    "no_new_assignment_after_hours": 12,
+    "dispatchable_statuses": [
+      "available",
+      "standby"
+    ],
+    "alert_severities": {
+      "ADVISORY": "Duty Operations Supervisor",
+      "WARNING": "District Superintendent",
+      "EMERGENCY": "Regional Director and Public Information Officer"
+    },
+    "alert_sms_max_chars": 280,
+    "alert_required_fields": [
+      "severity",
+      "headline",
+      "segment_ids",
+      "public_action",
+      "next_update"
+    ],
+    "road_statuses": [
+      "open",
+      "chains_required",
+      "restricted",
+      "closed"
+    ],
+    "closure_approver": "District Superintendent (avalanche closures: Avalanche Program Supervisor)",
+    "reopen_approver": "District Superintendent after a field inspection"
+  }
+}

@@ -1,0 +1,32 @@
+ADS Snow and Ice Control Plan: Priority Tiers and Service Levels
+Document ID: ADS-POL-001
+Owner: Office of Maintenance and Operations, Alaska Department of Snow (fictional agency)
+Effective: 2026-10-01 | Review cycle: annual
+
+1. Purpose
+This plan sets the order in which the Alaska Department of Snow (ADS) clears state roads during winter storms and the service level each road receives. Operators use it to decide where plows go first.
+
+2. Priority tiers
+Every maintained road segment is assigned one priority tier.
+- Tier 1: high-volume and lifeline routes. Examples: Glenn Highway (Anchorage to Palmer), Seward Highway (Anchorage to Tern Lake Junction), Parks Highway (Glenn Highway Junction to Willow), Richardson Highway (Fairbanks to North Pole, and Keystone Canyon to Thompson Pass as the only road to Valdez), Steese Highway (Fairbanks to Fox), Egan Drive in Juneau, and major city arterials such as Airport Way.
+- Tier 2: regional connectors and lower-volume highways. Examples: Sterling Highway, Parks Highway north of Willow, Knik-Goose Bay Road, Palmer-Wasilla Highway, Richardson Highway north of Thompson Pass.
+- Tier 3: low-volume and seasonal roads. Examples: Steese Highway beyond Fox, Glacier Highway beyond Auke Bay, Thane Road. Hatcher Pass Road (Gold Mint to Summit) is closed and not maintained from October 1 until the summer opening.
+
+3. When plowing starts (dispatch triggers)
+- Tier 1: dispatch when accumulation reaches 2 inches, or immediately when freezing rain or glazing is reported.
+- Tier 2: dispatch at 3 inches of accumulation.
+- Tier 3: dispatch at 4 inches of accumulation, day shift only unless the Duty Operations Supervisor approves overtime.
+
+4. Service levels during and after a storm
+- Tier 1: continuous plowing during the storm with a plow cycle of 2 hours or less; bare or wheel-path pavement within 4 hours after the storm ends.
+- Tier 2: plow cycle of 4 hours or less; passable with compact snow within 12 hours after the storm ends.
+- Tier 3: passable within 24 hours after the storm ends; full width within 36 hours.
+
+5. Dispatch priority codes
+Dispatch tickets use P1 for Tier 1 roads and safety-critical calls (crashes, stranded motorists, emergency services access), P2 for Tier 2 roads, and P3 for Tier 3 roads. The Duty Operations Supervisor may raise a ticket's priority for a documented safety reason.
+
+6. Ice and extreme cold
+During extreme cold (colder than -20 F) and ice fog, plows give way to sanders and graders with ice blades. Tier 1 routes are sanded at intersections, hills and curves first.
+
+7. Related documents
+ADS-SOP-002 Road Closure and Reopening Procedure; ADS-SOP-004 Crew Safety and Hours of Service; ADS-SOP-005 Equipment Deployment and Staging.

@@ -1,0 +1,15 @@
+{
+  "label": "v2",
+  "runs": [
+    {
+      "agent_package": "ads_ops_v2",
+      "prompt_version": "v2",
+      "agent_model": "gemini-3.7-flash",
+      "judge_model": "gemini-3.8-flash",
+      "judge_num_samples": 1,
+      "include_vertex_safety": false,
+      "include_hallucinations": true,
+      "started_utc": "2026-12-04 19:28 UTC"
+    }
+  ]
+}

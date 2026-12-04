@@ -1,0 +1,8 @@
+# Local development, evaluation and deployment. The deployed agent itself only
+# needs ads_ops/requirements.txt.
+google-adk[eval,mcp]>=2.11.0,<3.0.0
+google-cloud-aiplatform[agent-engines]>=1.158.0
+httpx>=0.27
+pyyaml>=6.0
+python-dotenv>=1.0
+pytest>=8.0

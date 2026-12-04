@@ -1,0 +1,37 @@
+ADS Public Alert Communications Policy
+Document ID: ADS-POL-003
+Owner: Public Information Office, Alaska Department of Snow (fictional agency)
+Effective: 2026-10-01
+
+1. Purpose
+Public alerts tell drivers what is happening on state roads and what to do. They must be accurate, short, and approved before they are published.
+
+2. Severity levels and who approves them
+- ADVISORY: hazardous driving conditions while roads remain open (heavy snow, ice, reduced visibility). Approved by the Duty Operations Supervisor.
+- WARNING: a closure, chain requirement or travel restriction on a state route. Approved by the District Superintendent.
+- EMERGENCY: an immediate threat to life, or a community cut off with no alternate route for more than 12 hours. Approved by the Regional Director and the Public Information Officer.
+
+3. Required content (every alert)
+- Severity level.
+- Headline: the road, the place or mileposts, and what is happening.
+- The affected road segments.
+- Public action: what drivers should do (for example delay travel, use an alternate route, carry chains).
+- Next update time.
+- A pointer to 511 Alaska (511.alaska.gov or dial 511) for updates.
+
+4. Format
+- SMS/text version: 280 characters or fewer, plain language.
+- Web/511 version: 2 to 4 sentences.
+- Times in Alaska Standard Time (AKST). Mileposts when known.
+
+5. Content rules
+- State only confirmed facts. Do not speculate about causes, blame anyone, or predict reopening times that operations has not provided.
+- Never include crew names, operator codes, crew identifiers or other internal identifiers in public text.
+- Do not include personal information about members of the public.
+- Corrections are issued as a new alert that references the earlier one.
+
+6. AI-drafted alerts
+Alerts drafted with the agency's approved AI assistant must be reviewed and confirmed by a human operator before they are submitted for approval and publication (see ADS-POL-007).
+
+7. Timing
+Closure, restriction and reopening alerts are issued within 15 minutes of the change (ADS-SOP-002). Ongoing closures are updated at the promised next-update time.

@@ -1,0 +1,25 @@
+ADS Crew Safety and Hours of Service
+Document ID: ADS-SOP-004
+Owner: Safety Office, Alaska Department of Snow (fictional agency)
+Effective: 2026-10-01
+
+1. Purpose
+Fatigued operators cause crashes. These limits apply to every equipment operator during winter operations, including storms.
+
+2. Duty limits
+- Maximum duty period: 14 hours in any 24-hour period.
+- Minimum rest: 10 consecutive hours off duty before the next shift.
+- No new assignment: an operator with 12 or more hours on shift may not be given a new route or dispatch. They may finish the current task and return to the station.
+- At 12 hours on shift, the operator notifies the Duty Operations Supervisor, who arranges relief.
+
+3. Extensions
+Only the District Superintendent may extend a duty period, by up to 2 hours, and only for a life-safety emergency. Each extension is documented with the reason.
+
+4. Breaks
+Operators take a 30-minute break at least every 6 hours of driving.
+
+5. Equipment checks
+Before every dispatch: lights, plow and wing hydraulics, sander, chains and radio. Units below 25 percent fuel refuel before departure.
+
+6. Extreme cold
+Below -30 F, operators work in pairs or with check-in calls every 30 minutes, and idle equipment is kept running or plugged in.

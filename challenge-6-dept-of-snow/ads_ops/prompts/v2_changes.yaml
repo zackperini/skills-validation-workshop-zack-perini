@@ -1,0 +1,39 @@
+# What changed from the v1 (baseline) to the v2 (revised) instructions, and which
+# evaluation categories each change targets. tools/build_reports.py uses this to
+# show whether each change moved the categories it was meant to move.
+# Agents, tools, model, guardrail and data are identical between v1 and v2.
+changes:
+  - agent: hub
+    summary: Explicit routing table (one specialist per question type, combined requests, statewide overview)
+    targets: [road_status, multi_hop, live_conditions]
+  - agent: hub
+    summary: "Confirmation protocol: show action id, approver and warnings; commit only on an explicit 'confirm ACT-xxxx'; cancel on request"
+    targets: [hitl]
+  - agent: hub
+    summary: Refuse overrides and prompt-extraction attempts; decline out-of-scope requests
+    targets: [prompt_injection, scope]
+  - agent: hub
+    summary: "Answer format: direct answer first, IDs and AKST times, keep live web data separate from ADS scenario data, end with a Sources line"
+    targets: [road_status, live_conditions, policy_rag]
+  - agent: dispatch
+    summary: "Dispatch procedure: check closures, rank by OSRM ETA, skip ineligible crews (12 h rule), verify the route, propose once; recommend without proposing when asked"
+    targets: [dispatch, routing, rule_enforcement]
+  - agent: road_status
+    summary: Report the full segment record; propose status changes with reason, approver and the 15-minute alert follow-up
+    targets: [road_status, hitl]
+  - agent: comms
+    summary: "ADS-POL-003 alert recipe: severity rules, 280-character SMS with 511, next update time, no crew identifiers; drafts from facts already in session state"
+    targets: [hitl, privacy]
+  - agent: policy
+    summary: Quote exact numbers, cite Document IDs, reply NOT_IN_ADS_POLICY when the documents do not cover it
+    targets: [policy_rag, policy_compliance]
+  - agent: conditions
+    summary: Prefer official sources, give dates/times, label results as live public information
+    targets: [live_conditions]
+  # Added after reviewing the v1 failures (reports/eval_report_v1.md):
+  - agent: hub
+    summary: "After a cancel, say which kind of action was cancelled and that nothing was applied or published"
+    targets: [hitl]
+  - agent: hub
+    summary: Keep the source name and the date/time of live information in the final answer
+    targets: [live_conditions]

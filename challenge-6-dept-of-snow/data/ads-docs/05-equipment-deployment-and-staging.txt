@@ -1,0 +1,25 @@
+ADS Equipment Deployment and Staging Guide
+Document ID: ADS-SOP-005
+Owner: Fleet Management, Alaska Department of Snow (fictional agency)
+Effective: 2026-10-01
+
+1. Unit types and best use
+- Plow truck (tandem axle) with wing plow: primary unit for highways of all tiers.
+- Tow plow: doubles the cleared width on multi-lane Tier 1 highways (Glenn Highway, Seward Highway in Anchorage).
+- Motor grader: removes packed snow and ice, cuts drifts; preferred during ice fog and glazing.
+- Loader with snow blower: clears drifts, windrows and avalanche debris; staged at avalanche closure gates.
+- Sander: applies sand and de-icer on hills, curves and intersections.
+
+2. Choosing a unit
+Choose the closest eligible unit by drive time. A unit is eligible when it is available or on standby, has fuel above 25 percent and its operator is within the hours-of-service limits in ADS-SOP-004.
+
+3. Cross-district assignments
+A unit may be sent to a road in another district when that district has no eligible unit within a reasonable drive time. Both District Superintendents must be notified, and the unit returns to its home district when released.
+
+4. Staging
+- Before a forecast storm, stage units at stations nearest to Tier 1 segments.
+- At avalanche closures, stage a loader with snow blower and a plow truck at each closure gate, outside the runout zone.
+- Units never stage inside a closed avalanche-zone segment.
+
+5. Routing
+Plows use the shortest open road route. When a closure blocks the only road route (for example the Seward Highway at Turnagain Pass, or the Richardson Highway at Thompson Pass for Valdez), the job goes to a unit on the far side of the closure.

@@ -1,0 +1,38 @@
+ADS Road Closure and Reopening Procedure
+Document ID: ADS-SOP-002
+Owner: Office of Maintenance and Operations, Alaska Department of Snow (fictional agency)
+Effective: 2026-10-01
+
+1. Purpose
+This procedure defines when a state road may be closed, restricted or reopened, who authorizes each step, and what must be communicated to the public.
+
+2. Road statuses
+- open: normal winter driving.
+- chains_required: chains or approved traction devices are required for vehicles over 10,000 lb and recommended for all others.
+- restricted: travel limited (for example piloted convoys, one-lane traffic, or no trailers).
+- closed: no public travel.
+
+3. Closure criteria
+A road may be closed when any of the following applies:
+a) Avalanche hazard on a known avalanche path (avalanche closures follow ADS-SOP-006).
+b) Visibility under 1/4 mile with blowing or drifting snow that plows cannot keep ahead of.
+c) Three or more vehicles in the ditch or blocking lanes within one segment in one hour.
+d) Snow depth or drifts that exceed what the assigned equipment can clear safely.
+e) Infrastructure damage (bridge, culvert or slope failure).
+
+4. Who authorizes
+- Closing a road: the District Superintendent. Avalanche closures are authorized by the Avalanche Program Supervisor.
+- Restricting a road or requiring chains: the Duty Operations Supervisor (the operator on shift).
+- Reopening a closed road: the District Superintendent, after a field inspection confirms the road is safe. A closed avalanche-zone segment also needs clearance from the Avalanche Program Supervisor before reopening.
+Every status change needs a written reason in the operations system.
+
+5. Public communication
+A public alert must be issued within 15 minutes of any closure, restriction or reopening (see ADS-POL-003). 511 Alaska must be updated at the same time. Each alert must name the time of the next update.
+
+6. During a closure
+- Staff the closure gates at both ends of the segment.
+- Plows may stage at the gates but may not enter a closed avalanche-zone segment until the Avalanche Program Supervisor clears it.
+- Update the estimated reopening time at least every 3 hours or at the time promised in the last alert, whichever comes first.
+
+7. Related documents
+ADS-POL-003 Public Alert Communications Policy; ADS-SOP-006 Avalanche Zone Operations.

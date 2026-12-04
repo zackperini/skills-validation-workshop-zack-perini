@@ -1,0 +1,25 @@
+ADS Avalanche Zone Operations
+Document ID: ADS-SOP-006
+Owner: Avalanche Program, Alaska Department of Snow (fictional agency)
+Effective: 2026-10-01
+
+1. Known avalanche zones on maintained roads
+- Seward Highway, Turnagain Arm (MP 105 to 98) and Turnagain Pass (MP 75 to 56).
+- Richardson Highway, Keystone Canyon to Thompson Pass (MP 18 to 37).
+- Hatcher Pass Road (seasonally closed).
+- Thane Road in Juneau near Sheep Creek.
+
+2. Hazard levels and actions
+- LOW or MODERATE: normal operations; no stopping signs in place.
+- CONSIDERABLE: plows operate in daylight only in the zone; no stopping; avalanche program on call.
+- HIGH: the Avalanche Program Supervisor decides whether to close the zone for control work. Plows do not enter a closed zone.
+- EXTREME: the zone is closed.
+
+3. Closure and clearance
+- The Avalanche Program Supervisor authorizes avalanche closures and is the only role that clears a closed zone for equipment.
+- After control work, crews clear debris with loaders and snow blowers before the District Superintendent reopens the road after a field inspection (ADS-SOP-002).
+
+4. Equipment safety
+- No plow, grader or loader enters a closed avalanche-zone segment until the Avalanche Program Supervisor clears it.
+- Equipment stages at the closure gates, outside runout zones.
+- Operators in the zone carry avalanche transceivers and keep radio contact.

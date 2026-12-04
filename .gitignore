@@ -30,4 +30,4 @@ build/
 
 # Logs
 *.log
-*.tmp
+*.tmpads_ops/data/*.bak

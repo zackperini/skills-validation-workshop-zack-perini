@@ -1,0 +1,10 @@
+.env
+ads_ops/.env
+.state/
+.venv/
+**/.adk/
+eval/generated/
+results/*/logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
