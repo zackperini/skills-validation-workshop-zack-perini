@@ -1,11 +1,11 @@
 # Skills Validation Workshop: Mission-Ready Agents (Zack Perini)
 
-Work for the six challenges of the Mission-Ready Agents: Skills Validation Workshop, built with Google ADK and Gemini on Google Cloud. Each folder is a self-contained project with its own README. The READMEs for Challenges 1, 5 and 6 open with a **For the grader** section that maps each requirement to its code and evidence.
+Work for the six challenges of the Mission-Ready Agents: Skills Validation Workshop, built with Google ADK and Gemini on Google Cloud. Each folder is a self-contained project with its own README. The READMEs for Challenges 1, 2, 5 and 6 open with a **For the grader** section that maps each requirement to its code and evidence.
 
 | # | Challenge | Folder | Agent | Evidence |
 |---|---|---|---|---|
 | 1 | Building a Multi-Agent Workflow with ADK | [`challenge-1-workflows`](challenge-1-workflows/) | Field Trip & Event Safety Planner: research → safety audit → plan writer graph workflow with human review | [README](challenge-1-workflows/README.md#for-the-grader), [screenshots](challenge-1-workflows/screenshots/) |
-| 2 | Integrating RAG and Google Search into an Agent | [`challenge-2-rag`](challenge-2-rag/) | Cairnfield Concierge: routes customer questions to a Vertex AI Search data store, Google Search, or both | [README](challenge-2-rag/README.md), [screenshots](challenge-2-rag/screenshots/) |
+| 2 | Integrating RAG and Google Search into an Agent | [`challenge-2-rag`](challenge-2-rag/) | Cairnfield Concierge: routes customer questions to a Vertex AI Search data store, Google Search, or both | [README](challenge-2-rag/README.md#for-the-grader), [screenshots](challenge-2-rag/screenshots/) |
 | 3 | Connecting Agents to External Systems with MCP | [`challenge-3-mcp`](challenge-3-mcp/) | Earthquake Watch: a custom USGS MCP server plus Google's BigQuery MCP server | [README](challenge-3-mcp/README.md), [screenshots](challenge-3-mcp/screenshots/) |
 | 4 | Evaluating Agent Performance with the Agent Evaluation API | [`challenge-4-evaluation`](challenge-4-evaluation/) | Harvest Crate support agent, evaluated with `adk eval`: baseline vs revised instructions | [README](challenge-4-evaluation/README.md), [reports](challenge-4-evaluation/reports/) |
 | 5 | Deploying an Agent to Gemini Enterprise | [`challenge-5-deployment`](challenge-5-deployment/) | Fact Checker, deployed to Agent Runtime and registered in Gemini Enterprise | [README](challenge-5-deployment/README.md#for-the-grader), [screenshots](challenge-5-deployment/screenshots/) |
