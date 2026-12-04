@@ -30,4 +30,5 @@ build/
 
 # Logs
 *.log
-*.tmpads_ops/data/*.bak
+*.tmp
+ads_ops/data/*.bak

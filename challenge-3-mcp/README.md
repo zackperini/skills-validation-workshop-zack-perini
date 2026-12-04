@@ -125,7 +125,7 @@ Open http://localhost:8000, pick **earthquake_watch**, and try the prompts below
 | Symptom | Fix |
 |---|---|
 | `gcloud beta services mcp enable` errors, or BigQuery MCP returns 403 *MCP not enabled* | 🌐 **Console → APIs & Services → Enabled APIs**: make sure **BigQuery API** is on (the BigQuery MCP server is enabled together with it). Retry the command after `gcloud components install beta`. |
-| BigQuery MCP returns 403 *permission denied* / `mcp.tools.call` | 🌐 **Console → IAM & Admin → IAM** → your student account → add **MCP Tool User**, **BigQuery Job User**, **BigQuery Data Viewer**. Lab accounts may not be allowed to edit IAM; if so, ask the proctor. |
+| BigQuery MCP returns 403 *permission denied* / `mcp.tools.call` | 🌐 **Console → IAM & Admin → IAM** → your student account → add **MCP Tool User**, **BigQuery Job User**, **BigQuery Data Viewer**. Lab accounts may not be allowed to edit IAM; if so, an account with IAM admin rights on the project must grant these roles. |
 | `DefaultCredentialsError` | Re-run `gcloud auth application-default login …` (step 1). |
 | Gemini 404 / model not found | Set `EARTHQUAKE_MODEL` in `.env` to a model your project can use (check 🌐 **Console → Vertex AI → Model Garden**). |
 | BigQuery agent uses wrong column names | 🌐 *(optional)* open **BigQuery Studio**, search `noaa_significant_earthquakes`, check the schema. The agent is told to call `get_table_info` first. |
