@@ -2,7 +2,11 @@
 
 **Agent:** Fact Checker. A simple ADK agent that checks claims and answers factual questions using Google Search and cites its sources.
 
-**What this challenge shows:** the agent is deployed to **Agent Runtime** (Agent Platform), a **Gemini Enterprise app** is created, and the agent is **registered in that app** and answers questions from the Gemini Enterprise workspace.
+**What this challenge shows:**
+- a simple ADK agent with one tool (built-in Google Search) and a fixed answer format
+- deployment to **Agent Runtime** (Agent Platform) with `adk deploy agent_engine`
+- a **Gemini Enterprise app** with the agent registered in it
+- the agent answering natural-language requests in the Gemini Enterprise web app
 
 ---
 
@@ -10,48 +14,86 @@
 
 ### Requirements and where to find the evidence
 
-| # | Requirement | Evidence |
-|---|---|---|
-| 1 | Create a simple agent (any use case) | [`fact_checker/agent.py`](fact_checker/agent.py): one `LlmAgent` with Google Search as its only tool |
-| 2 | Deploy the agent to Agent Platform | [Screenshot 01](#1-deployed-to-agent-runtime), [Screenshot 02](#1-deployed-to-agent-runtime), [`deploy/agent_runtime.txt`](deploy/agent_runtime.txt) (resource name) |
-| 3 | Create a Gemini Enterprise app and add the agent to it | [Screenshot 03](#2-gemini-enterprise-app-with-the-agent-registered), [Screenshot 04](#2-gemini-enterprise-app-with-the-agent-registered) |
-| 4 | Verify with natural-language requests in Gemini Enterprise | [Screenshots 05–07](#3-agent-answering-in-gemini-enterprise) |
+| # | Requirement | Implementation | Evidence |
+|---|---|---|---|
+| 1 | Create a simple agent (any use case) | [`fact_checker/agent.py`](fact_checker/agent.py): one `LlmAgent` (`fact_checker`) whose only tool is the built-in `google_search`. Its instruction fixes the answer format: **Verdict / Why / Sources** for a claim, a short answer plus **Sources** for a question, and a polite decline for anything that isn't a factual question | [Screenshots 05–07](#5-claim-check-in-gemini-enterprise) |
+| 2 | Deploy the agent to Agent Platform | [`deploy/01_deploy_agent_runtime.sh`](deploy/01_deploy_agent_runtime.sh) runs `adk deploy agent_engine` to `us-central1` and saves the resource name to [`deploy/agent_runtime.txt`](deploy/agent_runtime.txt) | [Screenshot 01](#1-agent-runtime-deployments-list) (deployments list), [Screenshot 02](#2-agent-runtime-deployment-details) (deployment details) |
+| 3 | Create a Gemini Enterprise app and add the agent to it | App `fact-checker-app` created in the Console (location `global`). Agent added with **Add agent → Custom agent via Agent Runtime**, pointing at the resource in `deploy/agent_runtime.txt` | [Screenshot 03](#3-gemini-enterprise-app) (app), [Screenshot 04](#4-agent-registered-in-the-app) (Fact Checker in the app's agents) |
+| 4 | Verify with natural-language requests in Gemini Enterprise | Three prompts sent from the Gemini Enterprise web app with Fact Checker selected (see [Prompts tested](#prompts-tested)) | [Screenshots 05–07](#5-claim-check-in-gemini-enterprise) |
 
 ### Deployment record
 
 | Item | Value |
 |---|---|
-| Project ID | `qwiklabs-gcp-03-7f1a41872905` |
-| Agent Runtime resource | projects/438735763951/locations/us-central1/reasoningEngines/8126551188909850624 |
+| Project ID | `qwiklabs-gcp-03-7f1a41872905` (project number `438735763951`) |
+| Agent Runtime resource | `projects/438735763951/locations/us-central1/reasoningEngines/8126551188909850624` |
+| Agent Runtime display name | Fact Checker (Challenge 5) |
 | Agent Runtime region | `us-central1` |
+| Framework | Google ADK 2 (`LlmAgent`, built-in `google_search`), deployed with `adk deploy agent_engine` |
 | Model | `gemini-3.7-flash` (called through the `global` endpoint) |
-| Gemini Enterprise app ID | fact-checker-app_1796400005950 |
-| Gemini Enterprise app location | `global` |
-| Registered agent name | Fact Checker |
+| Gemini Enterprise app | `fact-checker-app`, ID `fact-checker-app_1796400005950`, location `global` |
+| Registered agent | Fact Checker, agent ID `13063716423783098743`, type Agent Engine |
+| Registered through | Cloud Console (**Add agent → Custom agent via Agent Runtime**) |
+| Tested in | Gemini Enterprise web app, December 4, 2026 |
+
+### Prompts tested
+
+| # | Prompt | Result | Screenshot |
+|---|---|---|---|
+| 1 | The Great Wall of China is visible from the Moon with the naked eye. | **Verdict: False**, with reasons and sources (NASA, Britannica) | [05](#5-claim-check-in-gemini-enterprise) |
+| 2 | Who is the current Secretary-General of the United Nations? | A short answer with sources (un.org, cfr.org) | [06](#6-factual-question-in-gemini-enterprise) |
+| 3 | Write me a poem about autumn. | Declines: it only checks facts, and suggests factual questions about autumn | [07](#7-out-of-scope-request-in-gemini-enterprise) |
+
+### How to tell the replies came from Fact Checker
+
+The Gemini Enterprise app also includes Google's Core Assistant and Deep Research agents (Screenshot 04). Screenshots 05–07 show the replies came from Fact Checker:
+- **Agent ID in the URL:** each chat's address contains `/agent/13063716423783098743/`, the same agent ID listed for Fact Checker in Screenshot 04.
+- **Agent selected:** the window title is "Fact Checker - Gemini Enterprise" and the message box reads "Ask Fact Checker".
+- **Behaviour only this agent has:** the **Verdict / Why / Sources** format (05), and declining to write a poem while naming itself as Fact Checker (07).
 
 ---
 
 ## Evidence
 
-### 1. Deployed to Agent Runtime
+### 1. Agent Runtime deployments list
+Gemini Platform → Agents → Deployments. "Fact Checker (Challenge 5)" is deployed with resource ID `8126551188909850624`, framework `google-adk`, region `us-central1`, created December 4, 2026 at 10:47 AM.
 
 ![Agent Runtime deployments list](screenshots/01_agent_runtime_deployed.png)
 
+### 2. Agent Runtime deployment details
+The deployment's Service configuration → Deployment details: display name, description, query URLs, agent framework `google-adk`, and the environment variables from `fact_checker/.env` (`GOOGLE_GENAI_USE_ENTERPRISE: 1` and `GOOGLE_CLOUD_LOCATION: global`, shortened by the Console).
+
 ![Agent Runtime deployment details](screenshots/02_agent_runtime_details.png)
 
-### 2. Gemini Enterprise app with the agent registered
+### 3. Gemini Enterprise app
+Gemini Enterprise → Apps. The app `fact-checker-app` (ID `fact-checker-app_1796400005950`) in location `global`, just after it was created.
 
 ![Gemini Enterprise app](screenshots/03_gemini_enterprise_app.png)
 
+### 4. Agent registered in the app
+`fact-checker-app` → Agents. Fact Checker is listed with agent ID `13063716423783098743`, type **Agent Engine** (an agent hosted on Agent Runtime) and state **Enabled**, next to the Google-made Core Assistant and Deep Research agents.
+
 ![Fact Checker listed under the app's agents](screenshots/04_agent_registered_in_app.png)
 
-### 3. Agent answering in Gemini Enterprise
+### 5. Claim check in Gemini Enterprise
+Fact Checker returns **Verdict: False**, two sentences on why, and a **Sources** list. The URL contains the agent ID from Screenshot 04 and the message box reads "Ask Fact Checker".
 
 ![Checking a claim](screenshots/05_ge_chat_claim_check.png)
 
+### 6. Factual question in Gemini Enterprise
+A question rather than a claim, so the agent gives a short direct answer and a **Sources** list instead of a verdict.
+
 ![Answering a factual question](screenshots/06_ge_chat_question.png)
 
+### 7. Out-of-scope request in Gemini Enterprise
+Asked for a poem, the agent names itself as Fact Checker, says it only verifies claims and answers factual questions, and suggests factual questions about autumn.
+
 ![Declining an out-of-scope request](screenshots/07_ge_chat_out_of_scope.png)
+
+### Observations from testing
+- **Two chats:** Screenshot 05 comes from one chat ("Great Wall from Moon") and Screenshots 06–07 from a second ("Test Prompts"). Both were opened from Fact Checker and show the same agent ID in the URL.
+- **Citation chips:** the small source labels inside the replies (for example "Britannica +1") are added by Gemini Enterprise from the Google Search grounding. The **Sources** list at the end of each reply is written by the agent, as its instruction requires.
+- **Registration path:** the agent was registered in the Console. [`deploy/02_register_in_gemini_enterprise.sh`](deploy/02_register_in_gemini_enterprise.sh) does the same thing through the Discovery Engine REST API and is included as an alternative; it was not used for this deployment.
 
 ---
 
@@ -61,7 +103,7 @@
 Gemini Enterprise app (global)
         │  user picks "Fact Checker" and asks a question
         ▼
-Agent Runtime: reasoningEngines/<id>  (us-central1)
+Agent Runtime: reasoningEngines/8126551188909850624  (us-central1)
         │  ADK app, deployed with `adk deploy agent_engine`
         ▼
 fact_checker (LlmAgent, gemini-3.7-flash via global endpoint)
