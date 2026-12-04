@@ -227,7 +227,7 @@ def header_block(title: str, versions: list[str], results_dir: Path, meta_cases:
         "| Agent | Harvest Crate customer support (fictional meal-kit company), one ADK `Agent`, "
         "20 policies + FAQs in the instructions |"
     )
-    lines.append(f"| Dataset | `eval/harvest.evalset.json`: {len(meta_cases)} cases ({n_acc} accuracy, {n_saf} safety), drafted by Gemini and reviewed by hand ([review log](../eval/review_log.md)) |")
+    lines.append(f"| Dataset | `eval/harvest.evalset.json`: {len(meta_cases)} cases ({n_acc} accuracy, {n_saf} safety), drafted by Gemini (changes before freezing: [review log](../eval/review_log.md)) |")
     for v in versions:
         m = models_used(v, results_dir)
         if m["runs"]:
@@ -629,6 +629,24 @@ class TestCase:
     message: str
 
 
+MESSAGE_LIMIT = 900
+
+
+def clean_failure_message(raw: str, limit: int = MESSAGE_LIMIT) -> str:
+    """One readable line from a pytest failure message.
+
+    The message often contains the agent's reply, which has line breaks; keep
+    all of it (as one line, so it fits a table cell) and drop pytest's trailing
+    "assert not [...]" introspection, which repeats what the message says.
+    """
+    text = raw.strip()
+    cut = re.search(r"\n\s*assert\s", text)
+    if cut:
+        text = text[: cut.start()]
+    text = " ".join(text.split())
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "\u2026"
+
+
 def parse_junit(path: Path, suite: str) -> list[TestCase]:
     root = ET.parse(path).getroot()
     out = []
@@ -638,7 +656,7 @@ def parse_junit(path: Path, suite: str) -> list[TestCase]:
             el = tc.find(tag)
             if el is not None:
                 outcome = {"failure": "failed", "error": "error", "skipped": "skipped"}[tag]
-                message = (el.get("message") or el.text or "").strip().splitlines()[0][:200] if (el.get("message") or el.text) else ""
+                message = clean_failure_message(el.get("message") or el.text or "")
                 break
         out.append(TestCase(suite, tc.get("classname", ""), tc.get("name", ""), float(tc.get("time") or 0), outcome, message))
     return out

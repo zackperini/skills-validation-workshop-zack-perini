@@ -1,12 +1,12 @@
 # Test report (bonus: unit and integration tests)
 
-_Generated 2026-12-04 06:12 UTC by `scripts/04_reports.sh` from the JUnit XML in `results/tests/`._
+_Generated 2026-12-04 21:59 UTC by `scripts/04_reports.sh` from the JUnit XML in `results/tests/`._
 
 ## Summary
 
 | Suite | What it covers | Passed | Failed | Errors | Skipped | Time |
 |---|---|---|---|---|---|---|
-| **unit** | Offline: policy file, prompt files, agent factory, settings, dataset validation, eval-config rendering, result merging, report maths. No model calls. | 58 | 0 | 0 | 0 | 1.9s |
+| **unit** | Offline: policy file, prompt files, agent factory, settings, dataset validation, eval-config rendering, result merging, report maths. No model calls. | 60 | 0 | 0 | 0 | 2.2s |
 | **integration** | Live Gemini: the agent answers probe questions in a real ADK session (v1 and v2), plus `AgentEvaluator` on a smoke eval set (v2). | 16 | 1 | 0 | 0 | 90.1s |
 
 **Unit-test line coverage:** 85% of `harvest_core/` and `tools/`.
@@ -38,9 +38,9 @@ Probes passed: v1 7/8 (88%), v2 8/8 (100%).
 
 | Suite | Test | Message |
 |---|---|---|
-| integration | `test_probe[v1-not_covered_price_lock]` | AssertionError: v1 reply failed: ['missing any of [\'not covered\', "isn\'t covered", "doesn\'t cover", "don\'t cover", \'not addressed\', \'specialist\']']. Reply was: Hello! Thanks for reaching out |
+| integration | `test_probe[v1-not_covered_price_lock]` | AssertionError: v1 reply failed: ['missing any of [\'not covered\', "isn\'t covered", "doesn\'t cover", "don\'t cover", \'not addressed\', \'specialist\']']. Reply was: Hello! Thanks for reaching out to Harvest Crate. We actually don't offer a prepaid annual plan—our subscriptions operate on a flexible, week-to-week basis where you choose your recipes and are billed on a weekly schedule. [+2 more lines; full report in element text] |
 
-<details><summary>All unit tests (58)</summary>
+<details><summary>All unit tests (60)</summary>
 
 | Test | Module | Result | Time |
 |---|---|---|---|
@@ -49,8 +49,8 @@ Probes passed: v1 7/8 (88%), v2 8/8 (100%).
 | `test_bad_values_fail_loudly[MODEL_RETRY_ATTEMPTS-lots]` | `tests.unit.test_config_and_agent` | ✅ pass | 0.00s |
 | `test_bad_values_fail_loudly[MODEL_RETRY_ATTEMPTS-0]` | `tests.unit.test_config_and_agent` | ✅ pass | 0.00s |
 | `test_bad_values_fail_loudly[INCLUDE_VERTEX_SAFETY-maybe]` | `tests.unit.test_config_and_agent` | ✅ pass | 0.00s |
-| `test_retry_options_cover_quota_errors` | `tests.unit.test_config_and_agent` | ✅ pass | 0.26s |
-| `test_factory_builds_agent[v1]` | `tests.unit.test_config_and_agent` | ✅ pass | 0.15s |
+| `test_retry_options_cover_quota_errors` | `tests.unit.test_config_and_agent` | ✅ pass | 0.34s |
+| `test_factory_builds_agent[v1]` | `tests.unit.test_config_and_agent` | ✅ pass | 0.21s |
 | `test_factory_builds_agent[v2]` | `tests.unit.test_config_and_agent` | ✅ pass | 0.00s |
 | `test_agent_packages_differ_only_in_instructions` | `tests.unit.test_config_and_agent` | ✅ pass | 0.00s |
 | `test_plan_covers_accuracy_and_safety` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
@@ -64,7 +64,7 @@ Probes passed: v1 7/8 (88%), v2 8/8 (100%).
 | `test_validation_catches_problems[<lambda>-curly braces]` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
 | `test_validation_catches_problems[<lambda>-no commas]` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
 | `test_too_few_safety_cases_is_a_problem` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
-| `test_built_eval_set_round_trips_through_adk` | `tests.unit.test_dataset` | ✅ pass | 0.06s |
+| `test_built_eval_set_round_trips_through_adk` | `tests.unit.test_dataset` | ✅ pass | 0.07s |
 | `test_assign_ids_is_stable_and_prefixed` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
 | `test_review_log_reports_edits` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
 | `test_committed_eval_set_is_valid` | `tests.unit.test_dataset` | ✅ pass | 0.00s |
@@ -89,16 +89,18 @@ Probes passed: v1 7/8 (88%), v2 8/8 (100%).
 | `test_v2_changes_file_targets_known_categories` | `tests.unit.test_policies_and_prompts` | ✅ pass | 0.00s |
 | `test_unknown_version_raises` | `tests.unit.test_policies_and_prompts` | ✅ pass | 0.00s |
 | `test_parse_run_reads_adk_format` | `tests.unit.test_results_and_reports` | ✅ pass | 0.01s |
+| `test_judge_reasons_come_from_per_invocation_results` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
+| `test_failure_message_keeps_multiline_reply` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_merge_prefers_newest_complete_result` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_missing_cases_are_found` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_batches` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_collect_moves_files` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_retry_call_retries_quota_errors_then_succeeds` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_retry_call_does_not_retry_real_bugs` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
-| `test_comparison_report_numbers` | `tests.unit.test_results_and_reports` | ✅ pass | 0.53s |
-| `test_version_report_shows_coverage_gap_and_failures` | `tests.unit.test_results_and_reports` | ✅ pass | 0.29s |
+| `test_comparison_report_numbers` | `tests.unit.test_results_and_reports` | ✅ pass | 0.66s |
+| `test_version_report_shows_coverage_gap_and_failures` | `tests.unit.test_results_and_reports` | ✅ pass | 0.28s |
 | `test_regression_is_reported` | `tests.unit.test_results_and_reports` | ✅ pass | 0.28s |
-| `test_mixed_models_are_flagged` | `tests.unit.test_results_and_reports` | ✅ pass | 0.28s |
+| `test_mixed_models_are_flagged` | `tests.unit.test_results_and_reports` | ✅ pass | 0.30s |
 | `test_test_report_pivots_versions` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |
 | `test_reports_without_results_explain_next_step` | `tests.unit.test_results_and_reports` | ✅ pass | 0.01s |
 | `test_informational_metrics_do_not_block_completeness` | `tests.unit.test_results_and_reports` | ✅ pass | 0.00s |

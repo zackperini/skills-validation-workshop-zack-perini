@@ -105,6 +105,15 @@ def parse_run(path: Path) -> list[CaseResult]:
             )
         question = response = reference = ""
         per_inv = _get(cr, "eval_metric_result_per_invocation", []) or []
+        # For rubric metrics, the overall result only carries a placeholder
+        # rationale ("aggregated score..."); the judge's real reasons are in the
+        # per-invocation results. Every case here is a single turn.
+        if len(per_inv) == 1:
+            for pm in _get(per_inv[0], "eval_metric_results", []) or []:
+                pm_scores = _get(_get(pm, "details", {}) or {}, "rubric_scores", []) or []
+                pm_name = _get(pm, "metric_name")
+                if pm_scores and pm_name in metrics:
+                    metrics[pm_name].rubric_scores = pm_scores
         if per_inv:
             actual = _get(per_inv[0], "actual_invocation", {}) or {}
             expected = _get(per_inv[0], "expected_invocation", {}) or {}

@@ -18,6 +18,36 @@ def test_parse_run_reads_adk_format(tmp_path):
     assert set(case.metrics) == {"final_response_match_v2", "hallucinations_v1", "rubric_based_final_response_quality_v1"}
 
 
+def test_judge_reasons_come_from_per_invocation_results(tmp_path):
+    import json
+
+    path = write_run(tmp_path, "r", [make_case_result("a", all_scores(0.0))], 1.0)
+    data = json.loads(path.read_text())
+    for m in data["eval_case_results"][0]["overall_eval_metric_results"]:
+        for rs in (m.get("details") or {}).get("rubric_scores") or []:
+            rs["rationale"] = "This is an aggregated score derived from individual entries."
+    path.write_text(json.dumps(data))
+    (case,) = parse_run(path)
+    rubric = case.metrics["rubric_based_final_response_quality_v1"]
+    assert rubric.rubric_scores[0]["rationale"] == "Checked the fact."
+
+
+def test_failure_message_keeps_multiline_reply(tmp_path):
+    tests_dir = tmp_path / "tests"
+    tests_dir.mkdir()
+    suite = ET.Element("testsuite")
+    tc = ET.SubElement(suite, "testcase", classname="m", name="test_probe[v1-not_covered]", time="1")
+    ET.SubElement(tc, "failure", message=(
+        "AssertionError: v1 reply failed: ['missing']. Reply was: Hello!\n\n"
+        "We don't offer a prepaid plan.\n\nPlans start at 9.99 dollars.\n"
+        "assert not ['missing']"
+    ))
+    ET.ElementTree(suite).write(tests_dir / "integration.xml")
+    text, _ = build_reports.build_test_report(tests_dir)
+    assert "Reply was: Hello! We don't offer a prepaid plan. Plans start at 9.99 dollars." in text
+    assert "assert not" not in text
+
+
 def test_merge_prefers_newest_complete_result(tmp_path):
     runs = tmp_path / "v1" / "runs"
     write_run(runs, "old", [make_case_result("a", all_scores(0.0)), make_case_result("b", all_scores(0.9))], 100.0)
